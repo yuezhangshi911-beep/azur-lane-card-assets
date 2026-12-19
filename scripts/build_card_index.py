@@ -123,24 +123,41 @@ def resolve_skin_label(zh_name: str, slug: str, used: set[str]) -> str:
     return label
 
 
+def norm_slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", (text or "").lower()).strip("_")
+
+
 def main() -> None:
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     csv_by_zh: dict[str, dict[str, str]] = {}
+    csv_by_slug: dict[str, dict[str, str]] = {}
+    zh_counts: dict[str, int] = {}
     with INDEX_CSV_PATH.open("r", encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
-            csv_by_zh[row["中文名"].strip()] = row
+            zh = row["中文名"].strip()
+            en = (row.get("英文名") or "").strip()
+            zh_counts[zh] = zh_counts.get(zh, 0) + 1
+            csv_by_zh.setdefault(zh, row)
+            if en:
+                csv_by_slug[norm_slug(en)] = row
 
     entries = []
+    used_primary: set[str] = set()
     total_sets = 0
     for char_slug, info in manifest.get("characters", {}).items():
-        zh_name = info["zh_name"].strip()
+        raw_zh_name = info["zh_name"].strip()
         folder = info.get("folder", char_slug).strip()
-        csv_row = csv_by_zh.get(zh_name, {})
+        csv_row = csv_by_slug.get(norm_slug(folder)) or csv_by_slug.get(norm_slug(char_slug)) or csv_by_zh.get(raw_zh_name, {})
         en_name = (csv_row.get("英文名") or "").strip()
         faction = normalize_faction(csv_row.get("阵营", ""))
         ship_class = (csv_row.get("舰种") or "").strip()
 
-        ov = STARTER_OVERRIDES.get(zh_name)
+        zh_name = raw_zh_name
+        if zh_counts.get(raw_zh_name, 0) > 1 or zh_name in used_primary:
+            zh_name = f"{raw_zh_name}（{faction}）"
+        used_primary.add(zh_name)
+
+        ov = STARTER_OVERRIDES.get(raw_zh_name) if zh_name == raw_zh_name else None
         if ov:
             aliases = list(ov["aliases"])
             main_c, sub_c, rgb_c, mot_c = ov["palette"]
