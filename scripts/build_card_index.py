@@ -36,7 +36,7 @@ STARTER_OVERRIDES = {
             "bluray": "蓝光限定", "christmas": "圣诞", "hot_springs": "温泉",
             "party": "礼服", "race_queen": "赛车女郎", "roadtrip": "兜风",
             "spring": "旗袍", "summer": "泳装", "travel": "旅行",
-            "wedding": "婚纱", "highspeed_etoile": "极速联动", "meta": "META",
+            "wedding": "婚纱", "meta": "META",
         },
     },
     "贝尔法斯特": {
