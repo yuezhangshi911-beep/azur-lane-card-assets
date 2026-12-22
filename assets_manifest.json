@@ -1,7 +1,7 @@
 {
   "url_template": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/<char_slug>/<filename>",
-  "total_characters": 605,
-  "total_items": 2193,
+  "total_characters": 705,
+  "total_items": 2393,
   "characters": {
     "enterprise": {
       "zh_name": "企业",
@@ -65007,6 +65007,6206 @@
             ],
             "kb": 202.7,
             "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hestia/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "2b": {
+      "zh_name": "2B",
+      "folder": "2b",
+      "base": {
+        "source_file": "2BWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1094
+        ],
+        "orig_kb": 1381.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            855
+          ],
+          "kb": 207.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "2BPartyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1730,
+            2047
+          ],
+          "orig_kb": 2408.3,
+          "avatar": {
+            "file": "skin_party_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/skin_party_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_party_portrait.webp",
+            "size": [
+              1352,
+              1600
+            ],
+            "kb": 211.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/skin_party_portrait.webp"
+          }
+        }
+      ]
+    },
+    "a2": {
+      "zh_name": "A2",
+      "folder": "a2",
+      "base": {
+        "source_file": "A2WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1756
+        ],
+        "orig_kb": 2195.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1372
+          ],
+          "kb": 297.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "A2PartyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1323
+          ],
+          "orig_kb": 1639.8,
+          "avatar": {
+            "file": "skin_party_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/skin_party_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_party_portrait.webp",
+            "size": [
+              1600,
+              1034
+            ],
+            "kb": 139.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/skin_party_portrait.webp"
+          }
+        }
+      ]
+    },
+    "elise": {
+      "zh_name": "伊莉丝",
+      "folder": "elise",
+      "base": {
+        "source_file": "EliseWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1010
+        ],
+        "orig_kb": 1409.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            789
+          ],
+          "kb": 223.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "EliseSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2046,
+            1647
+          ],
+          "orig_kb": 1618.9,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1288
+            ],
+            "kb": 215.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "nagisa": {
+      "zh_name": "凪咲",
+      "folder": "nagisa",
+      "base": {
+        "source_file": "NagisaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1119,
+          1408
+        ],
+        "orig_kb": 664.7,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1119,
+            1408
+          ],
+          "kb": 161.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NagisaSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1806,
+            2048
+          ],
+          "orig_kb": 1545.3,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 9.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1411,
+              1600
+            ],
+            "kb": 304.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "yukino": {
+      "zh_name": "千乃",
+      "folder": "yukino",
+      "base": {
+        "source_file": "YukinoWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1492
+        ],
+        "orig_kb": 1731.7,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1166
+          ],
+          "kb": 270.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "YukinoSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1218
+          ],
+          "orig_kb": 2451.6,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 20.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              952
+            ],
+            "kb": 335.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "nyotengu": {
+      "zh_name": "女天狗",
+      "folder": "nyotengu",
+      "base": {
+        "source_file": "NyotenguWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1439,
+          1727
+        ],
+        "orig_kb": 1403.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 12.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1333,
+            1600
+          ],
+          "kb": 206.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NyotenguSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1089,
+            1518
+          ],
+          "orig_kb": 1631.8,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1089,
+              1518
+            ],
+            "kb": 259.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "patty": {
+      "zh_name": "派蒂",
+      "folder": "patty",
+      "base": {
+        "source_file": "PattyWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1716,
+          2048
+        ],
+        "orig_kb": 2222.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1341,
+            1600
+          ],
+          "kb": 265.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "PattySummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1725
+          ],
+          "orig_kb": 2366.4,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 14.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1348
+            ],
+            "kb": 224.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "tamaki": {
+      "zh_name": "环",
+      "folder": "tamaki",
+      "base": {
+        "source_file": "TamakiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2004,
+          1509
+        ],
+        "orig_kb": 1846.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1205
+          ],
+          "kb": 312.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "TamakiSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1976
+          ],
+          "orig_kb": 2204.9,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 11.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1544
+            ],
+            "kb": 310.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "honoka": {
+      "zh_name": "穗香",
+      "folder": "honoka",
+      "base": {
+        "source_file": "HonokaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1317,
+          1845
+        ],
+        "orig_kb": 835.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1142,
+            1600
+          ],
+          "kb": 198.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "HonokaSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2032,
+            2048
+          ],
+          "orig_kb": 2456.8,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 12.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1588,
+              1600
+            ],
+            "kb": 313.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "tsukushi": {
+      "zh_name": "筑紫",
+      "folder": "tsukushi",
+      "base": {
+        "source_file": "TsukushiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1508
+        ],
+        "orig_kb": 2450.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1178
+          ],
+          "kb": 298.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "TsukushiSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1777,
+            2047
+          ],
+          "orig_kb": 1308.9,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1389,
+              1600
+            ],
+            "kb": 174.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "monica": {
+      "zh_name": "莫妮卡",
+      "folder": "monica",
+      "base": {
+        "source_file": "MonicaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          779,
+          1248
+        ],
+        "orig_kb": 383.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            779,
+            1248
+          ],
+          "kb": 77.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MonicaSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1718,
+            2048
+          ],
+          "orig_kb": 3397.0,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1342,
+              1600
+            ],
+            "kb": 337.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "shizuku": {
+      "zh_name": "雫",
+      "folder": "shizuku",
+      "base": {
+        "source_file": "ShizukuWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          2021
+        ],
+        "orig_kb": 3644.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 11.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1579
+          ],
+          "kb": 332.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "ShizukuSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2038,
+            1840
+          ],
+          "orig_kb": 1772.7,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1445
+            ],
+            "kb": 187.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kasumi_venus_vacation": {
+      "zh_name": "霞",
+      "folder": "kasumi_venus_vacation",
+      "base": {
+        "source_file": "Kasumi_(Venus_Vacation)WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          562,
+          1424
+        ],
+        "orig_kb": 484.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            562,
+            1424
+          ],
+          "kb": 99.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Kasumi_(Venus_Vacation)SummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2043,
+            1128
+          ],
+          "orig_kb": 4286.6,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 26.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              883
+            ],
+            "kb": 602.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "luna": {
+      "zh_name": "露娜",
+      "folder": "luna",
+      "base": {
+        "source_file": "LunaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2022,
+          1821
+        ],
+        "orig_kb": 2158.2,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1441
+          ],
+          "kb": 308.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "LunaSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            464,
+            1404
+          ],
+          "orig_kb": 479.7,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              464,
+              1404
+            ],
+            "kb": 85.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "shandy": {
+      "zh_name": "香迪",
+      "folder": "shandy",
+      "base": {
+        "source_file": "ShandyWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1583
+        ],
+        "orig_kb": 2286.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1237
+          ],
+          "kb": 314.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "ShandySummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1819
+          ],
+          "orig_kb": 3674.7,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1421
+            ],
+            "kb": 348.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "black_heart": {
+      "zh_name": "圣黑之心",
+      "folder": "black_heart",
+      "base": {
+        "source_file": "Black_Heart.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1024,
+          1024
+        ],
+        "orig_kb": 990.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1024,
+            1024
+          ],
+          "kb": 233.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Black_HeartCollab.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1664,
+            2015
+          ],
+          "orig_kb": 1431.3,
+          "avatar": {
+            "file": "skin_collab_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/skin_collab_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_collab_portrait.webp",
+            "size": [
+              1321,
+              1600
+            ],
+            "kb": 319.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/skin_collab_portrait.webp"
+          }
+        }
+      ]
+    },
+    "purple_heart": {
+      "zh_name": "绀紫之心",
+      "folder": "purple_heart",
+      "base": {
+        "source_file": "Purple_Heart.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1024,
+          1024
+        ],
+        "orig_kb": 917.2,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1024,
+            1024
+          ],
+          "kb": 201.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Purple_HeartCollab.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            1024
+          ],
+          "orig_kb": 911.3,
+          "avatar": {
+            "file": "skin_collab_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 23.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/skin_collab_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_collab_portrait.webp",
+            "size": [
+              1024,
+              1024
+            ],
+            "kb": 154.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/skin_collab_portrait.webp"
+          }
+        }
+      ]
+    },
+    "white_heart": {
+      "zh_name": "群白之心",
+      "folder": "white_heart",
+      "base": {
+        "source_file": "White_Heart.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1024,
+          976
+        ],
+        "orig_kb": 708.7,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1024,
+            976
+          ],
+          "kb": 167.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "White_HeartCollab.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            922,
+            1024
+          ],
+          "orig_kb": 653.6,
+          "avatar": {
+            "file": "skin_collab_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 23.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/skin_collab_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_collab_portrait.webp",
+            "size": [
+              922,
+              1024
+            ],
+            "kb": 141.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/skin_collab_portrait.webp"
+          }
+        }
+      ]
+    },
+    "green_heart": {
+      "zh_name": "翡绿之心",
+      "folder": "green_heart",
+      "base": {
+        "source_file": "Green_Heart.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1024,
+          956
+        ],
+        "orig_kb": 1134.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1024,
+            956
+          ],
+          "kb": 255.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Green_HeartCollab.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            1024
+          ],
+          "orig_kb": 785.8,
+          "avatar": {
+            "file": "skin_collab_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/skin_collab_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_collab_portrait.webp",
+            "size": [
+              1024,
+              1024
+            ],
+            "kb": 158.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/skin_collab_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kotori_itsuka": {
+      "zh_name": "五河琴里",
+      "folder": "kotori_itsuka",
+      "base": {
+        "source_file": "Kotori_ItsukaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1435
+        ],
+        "orig_kb": 2004.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 25.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1121
+          ],
+          "kb": 270.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Kotori_ItsukaSummer.png",
+          "has_transparent_bg": false,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1214
+          ],
+          "orig_kb": 2431.5,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              948
+            ],
+            "kb": 144.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kaguya_yamai_yuzuru_yamai": {
+      "zh_name": "八舞耶俱矢·八舞夕弦",
+      "folder": "kaguya_yamai_yuzuru_yamai",
+      "base": {
+        "source_file": "Kaguya_Yamai・Yuzuru_YamaiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1966
+        ],
+        "orig_kb": 2152.7,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1536
+          ],
+          "kb": 347.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Kaguya_Yamai・Yuzuru_YamaiSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2010,
+            2047
+          ],
+          "orig_kb": 2087.1,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1571,
+              1600
+            ],
+            "kb": 280.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "yoshino": {
+      "zh_name": "四糸乃",
+      "folder": "yoshino",
+      "base": {
+        "source_file": "YoshinoWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1714
+        ],
+        "orig_kb": 1807.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 13.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1339
+          ],
+          "kb": 201.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "YoshinoSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2016,
+            2047
+          ],
+          "orig_kb": 2820.9,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1576,
+              1600
+            ],
+            "kb": 276.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "tohka_yatogami": {
+      "zh_name": "夜刀神十香",
+      "folder": "tohka_yatogami",
+      "base": {
+        "source_file": "Tohka_YatogamiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1157
+        ],
+        "orig_kb": 1435.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 26.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            904
+          ],
+          "kb": 226.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Tohka_YatogamiSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1553
+          ],
+          "orig_kb": 1547.6,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1213
+            ],
+            "kb": 189.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kurumi_tokisaki": {
+      "zh_name": "时崎狂三",
+      "folder": "kurumi_tokisaki",
+      "base": {
+        "source_file": "Kurumi_TokisakiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          2007
+        ],
+        "orig_kb": 2590.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1568
+          ],
+          "kb": 318.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Kurumi_TokisakiSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1348,
+            2043
+          ],
+          "orig_kb": 2480.1,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1056,
+              1600
+            ],
+            "kb": 269.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "origami_tobiichi": {
+      "zh_name": "鸢一折纸",
+      "folder": "origami_tobiichi",
+      "base": {
+        "source_file": "Origami_TobiichiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1983
+        ],
+        "orig_kb": 1637.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1549
+          ],
+          "kb": 245.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Origami_TobiichiSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1587
+          ],
+          "orig_kb": 2976.6,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1240
+            ],
+            "kb": 258.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "black_rock_shooter": {
+      "zh_name": "BLACK★ROCK SHOOTER",
+      "folder": "black_rock_shooter",
+      "base": {
+        "source_file": "BLACK★ROCK_SHOOTERWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1378
+        ],
+        "orig_kb": 1810.7,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1077
+          ],
+          "kb": 171.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "BLACK★ROCK_SHOOTERSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1707
+          ],
+          "orig_kb": 2741.9,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 11.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1334
+            ],
+            "kb": 224.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "dead_master": {
+      "zh_name": "DEAD MASTER",
+      "folder": "dead_master",
+      "base": {
+        "source_file": "DEAD_MASTERWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1889
+        ],
+        "orig_kb": 3203.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1476
+          ],
+          "kb": 332.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "DEAD_MASTERSummer.png",
+          "has_transparent_bg": false,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1210
+          ],
+          "orig_kb": 2359.1,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 11.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              945
+            ],
+            "kb": 111.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "georges_leygues": {
+      "zh_name": "乔治·莱格",
+      "folder": "georges_leygues",
+      "base": {
+        "source_file": "Georges_LeyguesWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          2033
+        ],
+        "orig_kb": 2271.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1588
+          ],
+          "kb": 308.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Georges_LeyguesMaidWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2047,
+            1747
+          ],
+          "orig_kb": 2338.4,
+          "avatar": {
+            "file": "skin_maid_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/skin_maid_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_maid_portrait.webp",
+            "size": [
+              1600,
+              1366
+            ],
+            "kb": 260.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/skin_maid_portrait.webp"
+          }
+        }
+      ]
+    },
+    "l_opini_tre": {
+      "zh_name": "倔强",
+      "folder": "l_opini_tre",
+      "base": {
+        "source_file": "L'Opiniâtre.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1282,
+          1282
+        ],
+        "orig_kb": 1011.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1282,
+            1282
+          ],
+          "kb": 268.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "L'OpiniâtreSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            995,
+            1026
+          ],
+          "orig_kb": 1130.9,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              995,
+              1026
+            ],
+            "kb": 234.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "le_hardi": {
+      "zh_name": "大胆",
+      "folder": "le_hardi",
+      "base": {
+        "source_file": "Le_Hardi.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2048,
+          1977
+        ],
+        "orig_kb": 4045.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1545
+          ],
+          "kb": 481.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Le_HardiHot_SpringsWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1285
+          ],
+          "orig_kb": 2428.7,
+          "avatar": {
+            "file": "skin_hot_springs_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 12.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/skin_hot_springs_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_hot_springs_portrait.webp",
+            "size": [
+              1600,
+              1004
+            ],
+            "kb": 290.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/skin_hot_springs_portrait.webp"
+          }
+        }
+      ]
+    },
+    "l_intrepide": {
+      "zh_name": "无惧",
+      "folder": "l_intrepide",
+      "base": {
+        "source_file": "L'IntrépideWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1874
+        ],
+        "orig_kb": 2596.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1464
+          ],
+          "kb": 326.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "L'IntrépideTheme_ParkWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2043,
+            2013
+          ],
+          "orig_kb": 2048.3,
+          "avatar": {
+            "file": "skin_theme_park_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/skin_theme_park_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_theme_park_portrait.webp",
+            "size": [
+              1600,
+              1577
+            ],
+            "kb": 308.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/skin_theme_park_portrait.webp"
+          }
+        }
+      ]
+    },
+    "cherbourg": {
+      "zh_name": "瑟堡",
+      "folder": "cherbourg",
+      "base": {
+        "source_file": "CherbourgWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1620
+        ],
+        "orig_kb": 2682.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1266
+          ],
+          "kb": 313.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "CherbourgTheme_ParkWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1249
+          ],
+          "orig_kb": 1848.1,
+          "avatar": {
+            "file": "skin_theme_park_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/skin_theme_park_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_theme_park_portrait.webp",
+            "size": [
+              1600,
+              976
+            ],
+            "kb": 239.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/skin_theme_park_portrait.webp"
+          }
+        }
+      ]
+    },
+    "normandie": {
+      "zh_name": "诺曼底",
+      "folder": "normandie",
+      "base": {
+        "source_file": "NormandieWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1015
+        ],
+        "orig_kb": 1113.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            793
+          ],
+          "kb": 175.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NormandieBunnyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1410
+          ],
+          "orig_kb": 1843.4,
+          "avatar": {
+            "file": "skin_bunny_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/skin_bunny_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_bunny_portrait.webp",
+            "size": [
+              1600,
+              1102
+            ],
+            "kb": 135.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/skin_bunny_portrait.webp"
+          }
+        }
+      ]
+    },
+    "bayard": {
+      "zh_name": "贝亚德",
+      "folder": "bayard",
+      "base": {
+        "source_file": "Bayard.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2037,
+          2048
+        ],
+        "orig_kb": 2719.2,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1591,
+            1600
+          ],
+          "kb": 345.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "BayardBunnyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1738,
+            2035
+          ],
+          "orig_kb": 2057.9,
+          "avatar": {
+            "file": "skin_bunny_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/skin_bunny_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_bunny_portrait.webp",
+            "size": [
+              1366,
+              1600
+            ],
+            "kb": 225.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/skin_bunny_portrait.webp"
+          }
+        }
+      ]
+    },
+    "bearn": {
+      "zh_name": "贝亚恩",
+      "folder": "bearn",
+      "base": {
+        "source_file": "Béarn.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2048,
+          1363
+        ],
+        "orig_kb": 1228.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 21.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1065
+          ],
+          "kb": 325.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "BéarnSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1162,
+            1088
+          ],
+          "orig_kb": 766.3,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1162,
+              1088
+            ],
+            "kb": 130.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "bois_belleau": {
+      "zh_name": "贝劳森林",
+      "folder": "bois_belleau",
+      "base": {
+        "source_file": "Bois_BelleauWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1409
+        ],
+        "orig_kb": 1482.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1101
+          ],
+          "kb": 211.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Bois_BelleauHot_Springs.png",
+          "has_transparent_bg": false,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1169
+          ],
+          "orig_kb": 2747.7,
+          "avatar": {
+            "file": "skin_hot_springs_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 12.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/skin_hot_springs_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_hot_springs_portrait.webp",
+            "size": [
+              1600,
+              913
+            ],
+            "kb": 164.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/skin_hot_springs_portrait.webp"
+          }
+        }
+      ]
+    },
+    "duquesne": {
+      "zh_name": "迪凯纳",
+      "folder": "duquesne",
+      "base": {
+        "source_file": "DuquesneWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1529
+        ],
+        "orig_kb": 2081.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 15.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1195
+          ],
+          "kb": 287.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "DuquesneHot_SpringsWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1699
+          ],
+          "orig_kb": 1307.1,
+          "avatar": {
+            "file": "skin_hot_springs_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 11.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/skin_hot_springs_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_hot_springs_portrait.webp",
+            "size": [
+              1600,
+              1327
+            ],
+            "kb": 174.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/skin_hot_springs_portrait.webp"
+          }
+        }
+      ]
+    },
+    "duguay_trouin": {
+      "zh_name": "迪盖·特鲁因",
+      "folder": "duguay_trouin",
+      "base": {
+        "source_file": "Duguay-TrouinWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1697
+        ],
+        "orig_kb": 2374.7,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 12.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1326
+          ],
+          "kb": 291.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Duguay-TrouinHot_SpringsWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1417
+          ],
+          "orig_kb": 1668.1,
+          "avatar": {
+            "file": "skin_hot_springs_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/skin_hot_springs_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_hot_springs_portrait.webp",
+            "size": [
+              1600,
+              1107
+            ],
+            "kb": 197.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/skin_hot_springs_portrait.webp"
+          }
+        }
+      ]
+    },
+    "lyon": {
+      "zh_name": "里昂",
+      "folder": "lyon",
+      "base": {
+        "source_file": "LyonWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1493
+        ],
+        "orig_kb": 1812.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1166
+          ],
+          "kb": 264.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "LyonSport.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1991,
+            2048
+          ],
+          "orig_kb": 3576.4,
+          "avatar": {
+            "file": "skin_sport_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 9.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/skin_sport_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_sport_portrait.webp",
+            "size": [
+              1555,
+              1600
+            ],
+            "kb": 296.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/skin_sport_portrait.webp"
+          }
+        }
+      ]
+    },
+    "arromanches": {
+      "zh_name": "阿罗芒什",
+      "folder": "arromanches",
+      "base": {
+        "source_file": "ArromanchesWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1895,
+          2048
+        ],
+        "orig_kb": 2140.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 15.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1480,
+            1600
+          ],
+          "kb": 338.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "ArromanchesTheme_ParkWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1752,
+            2048
+          ],
+          "orig_kb": 1340.9,
+          "avatar": {
+            "file": "skin_theme_park_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/skin_theme_park_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_theme_park_portrait.webp",
+            "size": [
+              1369,
+              1600
+            ],
+            "kb": 198.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/skin_theme_park_portrait.webp"
+          }
+        }
+      ]
+    },
+    "massena": {
+      "zh_name": "马塞纳",
+      "folder": "massena",
+      "base": {
+        "source_file": "MassénaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1432
+        ],
+        "orig_kb": 2500.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1119
+          ],
+          "kb": 333.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MassénaHot_SpringsWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1499
+          ],
+          "orig_kb": 1789.9,
+          "avatar": {
+            "file": "skin_hot_springs_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/skin_hot_springs_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_hot_springs_portrait.webp",
+            "size": [
+              1600,
+              1171
+            ],
+            "kb": 271.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/skin_hot_springs_portrait.webp"
+          }
+        }
+      ]
+    },
+    "universal_bulin": {
+      "zh_name": "泛用型布里",
+      "folder": "universal_bulin",
+      "base": {
+        "source_file": "Universal_Bulin.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          670,
+          1024
+        ],
+        "orig_kb": 572.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 13.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            670,
+            1024
+          ],
+          "kb": 111.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Universal_BulinFairy_TaleWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1724,
+            2038
+          ],
+          "orig_kb": 1556.7,
+          "avatar": {
+            "file": "skin_fairy_tale_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/skin_fairy_tale_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_fairy_tale_portrait.webp",
+            "size": [
+              1353,
+              1600
+            ],
+            "kb": 222.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/skin_fairy_tale_portrait.webp"
+          }
+        }
+      ]
+    },
+    "gouden_leeuw": {
+      "zh_name": "金狮",
+      "folder": "gouden_leeuw",
+      "base": {
+        "source_file": "Gouden_LeeuwWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          987
+        ],
+        "orig_kb": 1411.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            771
+          ],
+          "kb": 244.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Gouden_LeeuwMaidWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2038,
+            1627
+          ],
+          "orig_kb": 2095.2,
+          "avatar": {
+            "file": "skin_maid_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/skin_maid_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_maid_portrait.webp",
+            "size": [
+              1600,
+              1277
+            ],
+            "kb": 355.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/skin_maid_portrait.webp"
+          }
+        }
+      ]
+    },
+    "mikazuki": {
+      "zh_name": "三日月",
+      "folder": "mikazuki",
+      "base": {
+        "source_file": "Mikazuki.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          907,
+          1024
+        ],
+        "orig_kb": 779.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 15.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            907,
+            1024
+          ],
+          "kb": 158.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MikazukiHalloween.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            928,
+            1024
+          ],
+          "orig_kb": 955.9,
+          "avatar": {
+            "file": "skin_halloween_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/skin_halloween_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_halloween_portrait.webp",
+            "size": [
+              928,
+              1024
+            ],
+            "kb": 167.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/skin_halloween_portrait.webp"
+          }
+        }
+      ]
+    },
+    "shiranui": {
+      "zh_name": "不知火",
+      "folder": "shiranui",
+      "base": {
+        "source_file": "Shiranui.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          720,
+          1271
+        ],
+        "orig_kb": 709.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 11.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            720,
+            1271
+          ],
+          "kb": 127.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "ShiranuiKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            931,
+            1026
+          ],
+          "orig_kb": 997.4,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 14.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              931,
+              1026
+            ],
+            "kb": 168.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "i_13": {
+      "zh_name": "伊13",
+      "folder": "i_13",
+      "base": {
+        "source_file": "I-13.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1026,
+          1004
+        ],
+        "orig_kb": 1099.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1026,
+            1004
+          ],
+          "kb": 174.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "I-13TravelWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1868,
+            2047
+          ],
+          "orig_kb": 1393.4,
+          "avatar": {
+            "file": "skin_travel_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/skin_travel_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_travel_portrait.webp",
+            "size": [
+              1460,
+              1600
+            ],
+            "kb": 180.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/skin_travel_portrait.webp"
+          }
+        }
+      ]
+    },
+    "i_14": {
+      "zh_name": "伊14",
+      "folder": "i_14",
+      "base": {
+        "source_file": "I-14WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1964
+        ],
+        "orig_kb": 2596.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1534
+          ],
+          "kb": 338.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "I-14SpookyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1198
+          ],
+          "orig_kb": 1793.0,
+          "avatar": {
+            "file": "skin_spooky_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/skin_spooky_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_spooky_portrait.webp",
+            "size": [
+              1600,
+              936
+            ],
+            "kb": 169.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/skin_spooky_portrait.webp"
+          }
+        }
+      ]
+    },
+    "i_168": {
+      "zh_name": "伊168",
+      "folder": "i_168",
+      "base": {
+        "source_file": "I-168.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1312,
+          1368
+        ],
+        "orig_kb": 1123.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1312,
+            1368
+          ],
+          "kb": 305.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "I-168Festival.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            995,
+            1026
+          ],
+          "orig_kb": 598.0,
+          "avatar": {
+            "file": "skin_festival_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/skin_festival_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_festival_portrait.webp",
+            "size": [
+              995,
+              1026
+            ],
+            "kb": 178.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/skin_festival_portrait.webp"
+          }
+        }
+      ]
+    },
+    "i_56": {
+      "zh_name": "伊56",
+      "folder": "i_56",
+      "base": {
+        "source_file": "I-56.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          899,
+          1026
+        ],
+        "orig_kb": 801.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            899,
+            1026
+          ],
+          "kb": 154.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "I-56School.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            547,
+            1026
+          ],
+          "orig_kb": 409.6,
+          "avatar": {
+            "file": "skin_school_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/skin_school_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_school_portrait.webp",
+            "size": [
+              547,
+              1026
+            ],
+            "kb": 75.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/skin_school_portrait.webp"
+          }
+        }
+      ]
+    },
+    "ise": {
+      "zh_name": "伊势",
+      "folder": "ise",
+      "base": {
+        "source_file": "Ise.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          867,
+          1024
+        ],
+        "orig_kb": 811.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            867,
+            1024
+          ],
+          "kb": 145.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "IseKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1792,
+            1224
+          ],
+          "orig_kb": 1156.7,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 24.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1600,
+              1093
+            ],
+            "kb": 196.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "suzunami": {
+      "zh_name": "凉波",
+      "folder": "suzunami",
+      "base": {
+        "source_file": "SuzunamiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1697,
+          1856
+        ],
+        "orig_kb": 1459.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 21.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1463,
+            1600
+          ],
+          "kb": 324.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "SuzunamiTheme_ParkWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1008,
+            2046
+          ],
+          "orig_kb": 1098.5,
+          "avatar": {
+            "file": "skin_theme_park_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/skin_theme_park_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_theme_park_portrait.webp",
+            "size": [
+              788,
+              1600
+            ],
+            "kb": 177.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/skin_theme_park_portrait.webp"
+          }
+        }
+      ]
+    },
+    "houshou": {
+      "zh_name": "凤翔",
+      "folder": "houshou",
+      "base": {
+        "source_file": "Houshou.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          891,
+          1024
+        ],
+        "orig_kb": 830.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            891,
+            1024
+          ],
+          "kb": 131.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "HoushouFestival.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            751,
+            1024
+          ],
+          "orig_kb": 890.1,
+          "avatar": {
+            "file": "skin_festival_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/skin_festival_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_festival_portrait.webp",
+            "size": [
+              751,
+              1024
+            ],
+            "kb": 173.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/skin_festival_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kako": {
+      "zh_name": "加古",
+      "folder": "kako",
+      "base": {
+        "source_file": "Kako.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          749,
+          1024
+        ],
+        "orig_kb": 501.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            749,
+            1024
+          ],
+          "kb": 82.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "KakoKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            991,
+            1024
+          ],
+          "orig_kb": 1060.9,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              991,
+              1024
+            ],
+            "kb": 176.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "uzuki": {
+      "zh_name": "卯月",
+      "folder": "uzuki",
+      "base": {
+        "source_file": "Uzuki.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          799,
+          1024
+        ],
+        "orig_kb": 790.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 15.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            799,
+            1024
+          ],
+          "kb": 144.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "UzukiSleepy.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            960
+          ],
+          "orig_kb": 837.2,
+          "avatar": {
+            "file": "skin_sleepy_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 12.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/skin_sleepy_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_sleepy_portrait.webp",
+            "size": [
+              1024,
+              960
+            ],
+            "kb": 144.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/skin_sleepy_portrait.webp"
+          }
+        }
+      ]
+    },
+    "makinami": {
+      "zh_name": "卷波",
+      "folder": "makinami",
+      "base": {
+        "source_file": "Makinami.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1026,
+          1023
+        ],
+        "orig_kb": 1123.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1026,
+            1023
+          ],
+          "kb": 198.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MakinamiSchoolWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            980,
+            991
+          ],
+          "orig_kb": 683.3,
+          "avatar": {
+            "file": "skin_school_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/skin_school_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_school_portrait.webp",
+            "size": [
+              980,
+              991
+            ],
+            "kb": 167.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/skin_school_portrait.webp"
+          }
+        }
+      ]
+    },
+    "furutaka": {
+      "zh_name": "古鹰",
+      "folder": "furutaka",
+      "base": {
+        "source_file": "Furutaka.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          964,
+          1024
+        ],
+        "orig_kb": 574.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            964,
+            1024
+          ],
+          "kb": 91.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "FurutakaKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            1000
+          ],
+          "orig_kb": 987.7,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1024,
+              1000
+            ],
+            "kb": 177.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "nayoro": {
+      "zh_name": "名寄",
+      "folder": "nayoro",
+      "base": {
+        "source_file": "NayoroWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1979
+        ],
+        "orig_kb": 2313.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1546
+          ],
+          "kb": 309.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NayoroSpecial_ExerciseWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1769
+          ],
+          "orig_kb": 2069.5,
+          "avatar": {
+            "file": "skin_special_exercise_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/skin_special_exercise_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_special_exercise_portrait.webp",
+            "size": [
+              1600,
+              1382
+            ],
+            "kb": 228.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/skin_special_exercise_portrait.webp"
+          }
+        }
+      ]
+    },
+    "hibiki": {
+      "zh_name": "响",
+      "folder": "hibiki",
+      "base": {
+        "source_file": "Hibiki.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1500,
+          1406
+        ],
+        "orig_kb": 1971.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1500,
+            1406
+          ],
+          "kb": 377.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "HibikiNew_Year.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1780,
+            2048
+          ],
+          "orig_kb": 1967.6,
+          "avatar": {
+            "file": "skin_new_year_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/skin_new_year_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_new_year_portrait.webp",
+            "size": [
+              1391,
+              1600
+            ],
+            "kb": 314.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/skin_new_year_portrait.webp"
+          }
+        }
+      ]
+    },
+    "yuubari": {
+      "zh_name": "夕张",
+      "folder": "yuubari",
+      "base": {
+        "source_file": "Yuubari.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1136,
+          1280
+        ],
+        "orig_kb": 1098.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 13.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1136,
+            1280
+          ],
+          "kb": 184.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "YuubariKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            961,
+            1026
+          ],
+          "orig_kb": 717.0,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              961,
+              1026
+            ],
+            "kb": 159.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "taekaze": {
+      "zh_name": "妙风",
+      "folder": "taekaze",
+      "base": {
+        "source_file": "TaekazeWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1946
+        ],
+        "orig_kb": 2357.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1520
+          ],
+          "kb": 311.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "TaekazeNinjaWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2044,
+            1378
+          ],
+          "orig_kb": 2092.9,
+          "avatar": {
+            "file": "skin_ninja_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/skin_ninja_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_ninja_portrait.webp",
+            "size": [
+              1600,
+              1079
+            ],
+            "kb": 179.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/skin_ninja_portrait.webp"
+          }
+        }
+      ]
+    },
+    "yamakaze": {
+      "zh_name": "山风",
+      "folder": "yamakaze",
+      "base": {
+        "source_file": "YamakazeWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1495,
+          1259
+        ],
+        "orig_kb": 1111.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 22.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1495,
+            1259
+          ],
+          "kb": 254.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "YamakazeBunnyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1528,
+            1055
+          ],
+          "orig_kb": 1534.9,
+          "avatar": {
+            "file": "skin_bunny_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/skin_bunny_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_bunny_portrait.webp",
+            "size": [
+              1528,
+              1055
+            ],
+            "kb": 289.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/skin_bunny_portrait.webp"
+          }
+        }
+      ]
+    },
+    "sendai": {
+      "zh_name": "川内",
+      "folder": "sendai",
+      "base": {
+        "source_file": "Sendai.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1024,
+          913
+        ],
+        "orig_kb": 953.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 26.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1024,
+            913
+          ],
+          "kb": 206.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "SendaiKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            956,
+            1024
+          ],
+          "orig_kb": 1015.9,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 21.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              956,
+              1024
+            ],
+            "kb": 183.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "fumizuki": {
+      "zh_name": "文月",
+      "folder": "fumizuki",
+      "base": {
+        "source_file": "Fumizuki.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          728,
+          1026
+        ],
+        "orig_kb": 779.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 12.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            728,
+            1026
+          ],
+          "kb": 120.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "FumizukiSleepy.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            545,
+            1026
+          ],
+          "orig_kb": 455.3,
+          "avatar": {
+            "file": "skin_sleepy_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 11.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/skin_sleepy_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_sleepy_portrait.webp",
+            "size": [
+              545,
+              1026
+            ],
+            "kb": 79.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/skin_sleepy_portrait.webp"
+          }
+        }
+      ]
+    },
+    "hyuuga": {
+      "zh_name": "日向",
+      "folder": "hyuuga",
+      "base": {
+        "source_file": "Hyuuga.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          934,
+          1024
+        ],
+        "orig_kb": 780.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            934,
+            1024
+          ],
+          "kb": 138.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "HyuugaKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1400,
+            779
+          ],
+          "orig_kb": 894.1,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1400,
+              779
+            ],
+            "kb": 161.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "asanagi": {
+      "zh_name": "朝凪",
+      "folder": "asanagi",
+      "base": {
+        "source_file": "AsanagiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1309,
+          964
+        ],
+        "orig_kb": 1132.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 23.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1309,
+            964
+          ],
+          "kb": 221.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "AsanagiSummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1468
+          ],
+          "orig_kb": 1483.0,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1147
+            ],
+            "kb": 152.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kizu": {
+      "zh_name": "木津",
+      "folder": "kizu",
+      "base": {
+        "source_file": "KizuWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2034,
+          2048
+        ],
+        "orig_kb": 2813.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 28.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1589,
+            1600
+          ],
+          "kb": 444.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "KizuSpecial_ExerciseWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1157
+          ],
+          "orig_kb": 1743.0,
+          "avatar": {
+            "file": "skin_special_exercise_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 12.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/skin_special_exercise_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_special_exercise_portrait.webp",
+            "size": [
+              1600,
+              904
+            ],
+            "kb": 346.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/skin_special_exercise_portrait.webp"
+          }
+        }
+      ]
+    },
+    "matsukaze": {
+      "zh_name": "松风",
+      "folder": "matsukaze",
+      "base": {
+        "source_file": "Matsukaze.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          814,
+          1024
+        ],
+        "orig_kb": 758.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            814,
+            1024
+          ],
+          "kb": 149.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MatsukazeKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            929
+          ],
+          "orig_kb": 928.1,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 22.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1024,
+              929
+            ],
+            "kb": 180.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "minase": {
+      "zh_name": "水无濑",
+      "folder": "minase",
+      "base": {
+        "source_file": "MinaseWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1392
+        ],
+        "orig_kb": 2362.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1088
+          ],
+          "kb": 310.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MinaseNinjaWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1519
+          ],
+          "orig_kb": 1728.6,
+          "avatar": {
+            "file": "skin_ninja_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/skin_ninja_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_ninja_portrait.webp",
+            "size": [
+              1600,
+              1187
+            ],
+            "kb": 202.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/skin_ninja_portrait.webp"
+          }
+        }
+      ]
+    },
+    "asama": {
+      "zh_name": "浅间",
+      "folder": "asama",
+      "base": {
+        "source_file": "AsamaWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          984
+        ],
+        "orig_kb": 1405.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 21.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            769
+          ],
+          "kb": 251.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "AsamaNinjaWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1271
+          ],
+          "orig_kb": 1629.4,
+          "avatar": {
+            "file": "skin_ninja_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 14.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/skin_ninja_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_ninja_portrait.webp",
+            "size": [
+              1600,
+              993
+            ],
+            "kb": 217.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/skin_ninja_portrait.webp"
+          }
+        }
+      ]
+    },
+    "uranami": {
+      "zh_name": "浦波",
+      "folder": "uranami",
+      "base": {
+        "source_file": "Uranami.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2048,
+          1827
+        ],
+        "orig_kb": 1919.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 14.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1427
+          ],
+          "kb": 325.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "UranamiMisc.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1400,
+            1386
+          ],
+          "orig_kb": 1046.5,
+          "avatar": {
+            "file": "skin_misc_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/skin_misc_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_misc_portrait.webp",
+            "size": [
+              1400,
+              1386
+            ],
+            "kb": 343.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/skin_misc_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kiyonami": {
+      "zh_name": "清波",
+      "folder": "kiyonami",
+      "base": {
+        "source_file": "Kiyonami.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          995,
+          1117
+        ],
+        "orig_kb": 613.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 14.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            995,
+            1117
+          ],
+          "kb": 132.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "KiyonamiChristmas.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1197,
+            1202
+          ],
+          "orig_kb": 1027.0,
+          "avatar": {
+            "file": "skin_christmas_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 16.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/skin_christmas_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_christmas_portrait.webp",
+            "size": [
+              1197,
+              1202
+            ],
+            "kb": 262.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/skin_christmas_portrait.webp"
+          }
+        }
+      ]
+    },
+    "watarase": {
+      "zh_name": "渡良濑",
+      "folder": "watarase",
+      "base": {
+        "source_file": "Watarase.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2048,
+          1816
+        ],
+        "orig_kb": 2134.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1419
+          ],
+          "kb": 314.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "WatarasePartyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1396
+          ],
+          "orig_kb": 2275.4,
+          "avatar": {
+            "file": "skin_party_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/skin_party_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_party_portrait.webp",
+            "size": [
+              1600,
+              1091
+            ],
+            "kb": 328.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/skin_party_portrait.webp"
+          }
+        }
+      ]
+    },
+    "michishio": {
+      "zh_name": "满潮",
+      "folder": "michishio",
+      "base": {
+        "source_file": "Michishio.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          768,
+          1026
+        ],
+        "orig_kb": 745.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 23.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            768,
+            1026
+          ],
+          "kb": 132.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MichishioPartyWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1181,
+            1536
+          ],
+          "orig_kb": 864.6,
+          "avatar": {
+            "file": "skin_party_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 27.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/skin_party_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_party_portrait.webp",
+            "size": [
+              1181,
+              1536
+            ],
+            "kb": 300.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/skin_party_portrait.webp"
+          }
+        }
+      ]
+    },
+    "yura": {
+      "zh_name": "由良",
+      "folder": "yura",
+      "base": {
+        "source_file": "YuraWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1760,
+          1156
+        ],
+        "orig_kb": 1442.2,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1051
+          ],
+          "kb": 275.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "YuraBunny.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1930
+          ],
+          "orig_kb": 2142.4,
+          "avatar": {
+            "file": "skin_bunny_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/skin_bunny_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_bunny_portrait.webp",
+            "size": [
+              1600,
+              1508
+            ],
+            "kb": 272.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/skin_bunny_portrait.webp"
+          }
+        }
+      ]
+    },
+    "shirayuki": {
+      "zh_name": "白雪",
+      "folder": "shirayuki",
+      "base": {
+        "source_file": "Shirayuki.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2048,
+          1536
+        ],
+        "orig_kb": 1598.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1200
+          ],
+          "kb": 228.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "ShirayukiSchool.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1864
+          ],
+          "orig_kb": 1930.2,
+          "avatar": {
+            "file": "skin_school_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 10.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/skin_school_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_school_portrait.webp",
+            "size": [
+              1600,
+              1456
+            ],
+            "kb": 307.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/skin_school_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kamikaze": {
+      "zh_name": "神风",
+      "folder": "kamikaze",
+      "base": {
+        "source_file": "Kamikaze.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          899,
+          1026
+        ],
+        "orig_kb": 846.2,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 23.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            899,
+            1026
+          ],
+          "kb": 170.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "KamikazeKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            1017
+          ],
+          "orig_kb": 1023.5,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 20.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1024,
+              1017
+            ],
+            "kb": 202.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "kii": {
+      "zh_name": "纪伊",
+      "folder": "kii",
+      "base": {
+        "source_file": "KiiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1819,
+          2048
+        ],
+        "orig_kb": 2537.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 21.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1421,
+            1600
+          ],
+          "kb": 304.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "KiiSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2000,
+            2048
+          ],
+          "orig_kb": 3304.1,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1562,
+              1600
+            ],
+            "kb": 343.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "ayase": {
+      "zh_name": "绫濑",
+      "folder": "ayase",
+      "base": {
+        "source_file": "AyaseWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1671
+        ],
+        "orig_kb": 1974.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 14.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1305
+          ],
+          "kb": 281.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "AyaseHome_RelaxationWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1669
+          ],
+          "orig_kb": 1867.3,
+          "avatar": {
+            "file": "skin_home_relaxation_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/skin_home_relaxation_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_home_relaxation_portrait.webp",
+            "size": [
+              1600,
+              1304
+            ],
+            "kb": 148.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/skin_home_relaxation_portrait.webp"
+          }
+        }
+      ]
+    },
+    "arashio": {
+      "zh_name": "荒潮",
+      "folder": "arashio",
+      "base": {
+        "source_file": "Arashio.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          663,
+          1026
+        ],
+        "orig_kb": 715.2,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 21.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            663,
+            1026
+          ],
+          "kb": 113.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "ArashioFestivalWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1568,
+            928
+          ],
+          "orig_kb": 438.2,
+          "avatar": {
+            "file": "skin_festival_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/skin_festival_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_festival_portrait.webp",
+            "size": [
+              1568,
+              928
+            ],
+            "kb": 128.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/skin_festival_portrait.webp"
+          }
+        }
+      ]
+    },
+    "fujinami": {
+      "zh_name": "藤波",
+      "folder": "fujinami",
+      "base": {
+        "source_file": "FujinamiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1357
+        ],
+        "orig_kb": 1771.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1060
+          ],
+          "kb": 266.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "FujinamiHome_RelaxationWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1426,
+            2047
+          ],
+          "orig_kb": 1994.8,
+          "avatar": {
+            "file": "skin_home_relaxation_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/skin_home_relaxation_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_home_relaxation_portrait.webp",
+            "size": [
+              1115,
+              1600
+            ],
+            "kb": 212.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/skin_home_relaxation_portrait.webp"
+          }
+        }
+      ]
+    },
+    "oumi": {
+      "zh_name": "近江",
+      "folder": "oumi",
+      "base": {
+        "source_file": "OumiWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1315
+        ],
+        "orig_kb": 2395.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 14.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1027
+          ],
+          "kb": 301.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "OumiNinjaWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            930
+          ],
+          "orig_kb": 1536.9,
+          "avatar": {
+            "file": "skin_ninja_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 8.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/skin_ninja_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_ninja_portrait.webp",
+            "size": [
+              1600,
+              727
+            ],
+            "kb": 211.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/skin_ninja_portrait.webp"
+          }
+        }
+      ]
+    },
+    "nachi": {
+      "zh_name": "那智",
+      "folder": "nachi",
+      "base": {
+        "source_file": "Nachi.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          827,
+          1019
+        ],
+        "orig_kb": 591.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            827,
+            1019
+          ],
+          "kb": 93.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NachiKaiWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1591
+          ],
+          "orig_kb": 2993.2,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 20.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1600,
+              1243
+            ],
+            "kb": 315.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "naka": {
+      "zh_name": "那珂",
+      "folder": "naka",
+      "base": {
+        "source_file": "Naka.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1026,
+          792
+        ],
+        "orig_kb": 850.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 26.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1026,
+            792
+          ],
+          "kb": 153.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NakaSummer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            1718
+          ],
+          "orig_kb": 2220.3,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 31.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1342
+            ],
+            "kb": 378.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "suzuya": {
+      "zh_name": "铃谷",
+      "folder": "suzuya",
+      "base": {
+        "source_file": "Suzuya.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          919,
+          1026
+        ],
+        "orig_kb": 716.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            919,
+            1026
+          ],
+          "kb": 124.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "SuzuyaHospitalWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            996
+          ],
+          "orig_kb": 1647.4,
+          "avatar": {
+            "file": "skin_hospital_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/skin_hospital_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_hospital_portrait.webp",
+            "size": [
+              1600,
+              778
+            ],
+            "kb": 114.7,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/skin_hospital_portrait.webp"
+          }
+        }
+      ]
+    },
+    "nagatsuki": {
+      "zh_name": "长月",
+      "folder": "nagatsuki",
+      "base": {
+        "source_file": "Nagatsuki.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          694,
+          1026
+        ],
+        "orig_kb": 574.3,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 17.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            694,
+            1026
+          ],
+          "kb": 98.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NagatsukiMaid.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1400,
+            1360
+          ],
+          "orig_kb": 944.7,
+          "avatar": {
+            "file": "skin_maid_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/skin_maid_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_maid_portrait.webp",
+            "size": [
+              1400,
+              1360
+            ],
+            "kb": 314.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/skin_maid_portrait.webp"
+          }
+        }
+      ]
+    },
+    "nagara": {
+      "zh_name": "长良",
+      "folder": "nagara",
+      "base": {
+        "source_file": "Nagara.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          498,
+          1024
+        ],
+        "orig_kb": 581.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            498,
+            1024
+          ],
+          "kb": 102.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "NagaraSpring.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            2048,
+            2019
+          ],
+          "orig_kb": 2742.1,
+          "avatar": {
+            "file": "skin_spring_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 13.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/skin_spring_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_spring_portrait.webp",
+            "size": [
+              1600,
+              1577
+            ],
+            "kb": 311.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/skin_spring_portrait.webp"
+          }
+        }
+      ]
+    },
+    "abukuma": {
+      "zh_name": "阿武隈",
+      "folder": "abukuma",
+      "base": {
+        "source_file": "Abukuma.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          563,
+          1022
+        ],
+        "orig_kb": 486.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            563,
+            1022
+          ],
+          "kb": 83.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "AbukumaKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1024,
+            983
+          ],
+          "orig_kb": 908.1,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              1024,
+              983
+            ],
+            "kb": 163.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "mutsu": {
+      "zh_name": "陆奥",
+      "folder": "mutsu",
+      "base": {
+        "source_file": "Mutsu.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1024,
+          693
+        ],
+        "orig_kb": 780.6,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1024,
+            693
+          ],
+          "kb": 160.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "MutsuMaidWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            992,
+            1012
+          ],
+          "orig_kb": 469.2,
+          "avatar": {
+            "file": "skin_maid_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/skin_maid_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_maid_portrait.webp",
+            "size": [
+              992,
+              1012
+            ],
+            "kb": 104.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/skin_maid_portrait.webp"
+          }
+        }
+      ]
+    },
+    "ryuuhou": {
+      "zh_name": "龙凤",
+      "folder": "ryuuhou",
+      "base": {
+        "source_file": "Ryuuhou.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          2048,
+          1520
+        ],
+        "orig_kb": 1902.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 26.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1188
+          ],
+          "kb": 324.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "RyuuhouNew_Year.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            1563,
+            2048
+          ],
+          "orig_kb": 2227.8,
+          "avatar": {
+            "file": "skin_new_year_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/skin_new_year_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_new_year_portrait.webp",
+            "size": [
+              1221,
+              1600
+            ],
+            "kb": 335.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/skin_new_year_portrait.webp"
+          }
+        }
+      ]
+    },
+    "u_101": {
+      "zh_name": "U-101",
+      "folder": "u_101",
+      "base": {
+        "source_file": "U-101.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1026,
+          1026
+        ],
+        "orig_kb": 1128.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 25.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1026,
+            1026
+          ],
+          "kb": 210.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "U-101School.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            931,
+            1018
+          ],
+          "orig_kb": 1005.7,
+          "avatar": {
+            "file": "skin_school_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 23.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/skin_school_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_school_portrait.webp",
+            "size": [
+              931,
+              1018
+            ],
+            "kb": 231.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/skin_school_portrait.webp"
+          }
+        }
+      ]
+    },
+    "u_1206": {
+      "zh_name": "U-1206",
+      "folder": "u_1206",
+      "base": {
+        "source_file": "U-1206WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1056,
+          1154
+        ],
+        "orig_kb": 555.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 23.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1056,
+            1154
+          ],
+          "kb": 165.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "U-1206MaidWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1088,
+            1482
+          ],
+          "orig_kb": 910.0,
+          "avatar": {
+            "file": "skin_maid_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 22.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/skin_maid_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_maid_portrait.webp",
+            "size": [
+              1088,
+              1482
+            ],
+            "kb": 194.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/skin_maid_portrait.webp"
+          }
+        }
+      ]
+    },
+    "z16": {
+      "zh_name": "Z16",
+      "folder": "z16",
+      "base": {
+        "source_file": "Z16WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1568,
+          1262
+        ],
+        "orig_kb": 1161.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 19.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1568,
+            1262
+          ],
+          "kb": 247.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Z16SportWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            725,
+            1192
+          ],
+          "orig_kb": 417.1,
+          "avatar": {
+            "file": "skin_sport_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 20.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/skin_sport_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_sport_portrait.webp",
+            "size": [
+              725,
+              1192
+            ],
+            "kb": 99.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/skin_sport_portrait.webp"
+          }
+        }
+      ]
+    },
+    "z25": {
+      "zh_name": "Z25",
+      "folder": "z25",
+      "base": {
+        "source_file": "Z25.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          859,
+          1024
+        ],
+        "orig_kb": 745.1,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 20.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            859,
+            1024
+          ],
+          "kb": 139.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Z25Summer.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            929,
+            1024
+          ],
+          "orig_kb": 840.3,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              929,
+              1024
+            ],
+            "kb": 131.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "z26": {
+      "zh_name": "Z26",
+      "folder": "z26",
+      "base": {
+        "source_file": "Z26.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          1400,
+          1065
+        ],
+        "orig_kb": 790.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1400,
+            1065
+          ],
+          "kb": 286.1,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Z26CasualWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            1400,
+            1152
+          ],
+          "orig_kb": 1061.5,
+          "avatar": {
+            "file": "skin_casual_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 15.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/skin_casual_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_casual_portrait.webp",
+            "size": [
+              1400,
+              1152
+            ],
+            "kb": 212.6,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/skin_casual_portrait.webp"
+          }
+        }
+      ]
+    },
+    "alvitr": {
+      "zh_name": "亚尔薇特",
+      "folder": "alvitr",
+      "base": {
+        "source_file": "AlvitrWithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1561
+        ],
+        "orig_kb": 2756.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 13.8,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1220
+          ],
+          "kb": 317.7,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "AlvitrWorkWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2042,
+            2047
+          ],
+          "orig_kb": 2163.5,
+          "avatar": {
+            "file": "skin_work_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 18.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/skin_work_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_work_portrait.webp",
+            "size": [
+              1596,
+              1600
+            ],
+            "kb": 255.9,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/skin_work_portrait.webp"
+          }
+        }
+      ]
+    },
+    "u_552": {
+      "zh_name": "优可可妮",
+      "folder": "u_552",
+      "base": {
+        "source_file": "U-552WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1958
+        ],
+        "orig_kb": 1803.4,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 11.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1530
+          ],
+          "kb": 186.6,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "U-552Special_ExerciseWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            948,
+            2038
+          ],
+          "orig_kb": 696.5,
+          "avatar": {
+            "file": "skin_special_exercise_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/skin_special_exercise_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_special_exercise_portrait.webp",
+            "size": [
+              744,
+              1600
+            ],
+            "kb": 91.8,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/skin_special_exercise_portrait.webp"
+          }
+        }
+      ]
+    },
+    "u_2501": {
+      "zh_name": "优妮可欧伊",
+      "folder": "u_2501",
+      "base": {
+        "source_file": "U-2501WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2048,
+          1497
+        ],
+        "orig_kb": 2499.5,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 26.0,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1600,
+            1170
+          ],
+          "kb": 368.2,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "U-2501SummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1387
+          ],
+          "orig_kb": 1910.6,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.4,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              1084
+            ],
+            "kb": 300.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/skin_summer_portrait.webp"
+          }
+        }
+      ]
+    },
+    "karlsruhe": {
+      "zh_name": "卡尔斯鲁厄",
+      "folder": "karlsruhe",
+      "base": {
+        "source_file": "Karlsruhe.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": false,
+        "orig_size": [
+          783,
+          1026
+        ],
+        "orig_kb": 571.8,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 16.9,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            783,
+            1026
+          ],
+          "kb": 93.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "KarlsruheKai.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": false,
+          "orig_size": [
+            684,
+            1024
+          ],
+          "orig_kb": 546.6,
+          "avatar": {
+            "file": "skin_kai_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 22.2,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/skin_kai_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_kai_portrait.webp",
+            "size": [
+              684,
+              1024
+            ],
+            "kb": 105.3,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/skin_kai_portrait.webp"
+          }
+        }
+      ]
+    },
+    "z13": {
+      "zh_name": "埃丝特",
+      "folder": "z13",
+      "base": {
+        "source_file": "Z13WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          1939,
+          2048
+        ],
+        "orig_kb": 2625.9,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 18.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1515,
+            1600
+          ],
+          "kb": 259.5,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Z13WorkWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2024,
+            1840
+          ],
+          "orig_kb": 2099.4,
+          "avatar": {
+            "file": "skin_work_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 17.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/skin_work_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_work_portrait.webp",
+            "size": [
+              1600,
+              1455
+            ],
+            "kb": 232.5,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/skin_work_portrait.webp"
+          }
+        }
+      ]
+    },
+    "z15": {
+      "zh_name": "埃丽莎",
+      "folder": "z15",
+      "base": {
+        "source_file": "Z15WithoutBG.png",
+        "has_transparent_bg": true,
+        "is_without_bg_file": true,
+        "orig_size": [
+          2020,
+          2048
+        ],
+        "orig_kb": 2342.0,
+        "avatar": {
+          "file": "avatar.webp",
+          "size": [
+            200,
+            250
+          ],
+          "kb": 10.3,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/avatar.webp"
+        },
+        "portrait": {
+          "file": "portrait.webp",
+          "size": [
+            1578,
+            1600
+          ],
+          "kb": 275.4,
+          "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/portrait.webp"
+        }
+      },
+      "skins": [
+        {
+          "source_file": "Z15SummerWithoutBG.png",
+          "has_transparent_bg": true,
+          "is_without_bg_file": true,
+          "orig_size": [
+            2048,
+            1269
+          ],
+          "orig_kb": 2367.7,
+          "avatar": {
+            "file": "skin_summer_avatar.webp",
+            "size": [
+              200,
+              250
+            ],
+            "kb": 19.1,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/skin_summer_avatar.webp"
+          },
+          "portrait": {
+            "file": "skin_summer_portrait.webp",
+            "size": [
+              1600,
+              991
+            ],
+            "kb": 342.0,
+            "url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/skin_summer_portrait.webp"
           }
         }
       ]

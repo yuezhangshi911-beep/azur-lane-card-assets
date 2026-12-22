@@ -1,5 +1,5 @@
 // GitHub: yuezhangshi911-beep / azur-lane-card-assets
-// Total: 605 characters, 2193 sets
+// Total: 705 characters, 2393 sets
 
 /* === 企业 (enterprise) === */
 base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/avatar.webp"
@@ -5594,3 +5594,603 @@ base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-car
 base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hestia/portrait.webp"
 skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hestia/skin_summer_avatar.webp"
 skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hestia/skin_summer_portrait.webp"
+
+/* === 2B (2b) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/portrait.webp"
+skin_party_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/skin_party_avatar.webp"
+skin_party_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/2b/skin_party_portrait.webp"
+
+/* === A2 (a2) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/portrait.webp"
+skin_party_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/skin_party_avatar.webp"
+skin_party_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/a2/skin_party_portrait.webp"
+
+/* === 伊莉丝 (elise) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/elise/skin_summer_portrait.webp"
+
+/* === 凪咲 (nagisa) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagisa/skin_summer_portrait.webp"
+
+/* === 千乃 (yukino) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yukino/skin_summer_portrait.webp"
+
+/* === 女天狗 (nyotengu) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nyotengu/skin_summer_portrait.webp"
+
+/* === 派蒂 (patty) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/patty/skin_summer_portrait.webp"
+
+/* === 环 (tamaki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tamaki/skin_summer_portrait.webp"
+
+/* === 穗香 (honoka) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/honoka/skin_summer_portrait.webp"
+
+/* === 筑紫 (tsukushi) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tsukushi/skin_summer_portrait.webp"
+
+/* === 莫妮卡 (monica) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/monica/skin_summer_portrait.webp"
+
+/* === 雫 (shizuku) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shizuku/skin_summer_portrait.webp"
+
+/* === 霞 (kasumi_venus_vacation) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kasumi_venus_vacation/skin_summer_portrait.webp"
+
+/* === 露娜 (luna) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/luna/skin_summer_portrait.webp"
+
+/* === 香迪 (shandy) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shandy/skin_summer_portrait.webp"
+
+/* === 圣黑之心 (black_heart) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/portrait.webp"
+skin_collab_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/skin_collab_avatar.webp"
+skin_collab_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_heart/skin_collab_portrait.webp"
+
+/* === 绀紫之心 (purple_heart) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/portrait.webp"
+skin_collab_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/skin_collab_avatar.webp"
+skin_collab_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/purple_heart/skin_collab_portrait.webp"
+
+/* === 群白之心 (white_heart) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/portrait.webp"
+skin_collab_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/skin_collab_avatar.webp"
+skin_collab_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/white_heart/skin_collab_portrait.webp"
+
+/* === 翡绿之心 (green_heart) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/portrait.webp"
+skin_collab_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/skin_collab_avatar.webp"
+skin_collab_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/green_heart/skin_collab_portrait.webp"
+
+/* === 五河琴里 (kotori_itsuka) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kotori_itsuka/skin_summer_portrait.webp"
+
+/* === 八舞耶俱矢·八舞夕弦 (kaguya_yamai_yuzuru_yamai) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kaguya_yamai_yuzuru_yamai/skin_summer_portrait.webp"
+
+/* === 四糸乃 (yoshino) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yoshino/skin_summer_portrait.webp"
+
+/* === 夜刀神十香 (tohka_yatogami) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/tohka_yatogami/skin_summer_portrait.webp"
+
+/* === 时崎狂三 (kurumi_tokisaki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kurumi_tokisaki/skin_summer_portrait.webp"
+
+/* === 鸢一折纸 (origami_tobiichi) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/origami_tobiichi/skin_summer_portrait.webp"
+
+/* === BLACK★ROCK SHOOTER (black_rock_shooter) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/black_rock_shooter/skin_summer_portrait.webp"
+
+/* === DEAD MASTER (dead_master) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/dead_master/skin_summer_portrait.webp"
+
+/* === 乔治·莱格 (georges_leygues) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/portrait.webp"
+skin_maid_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/skin_maid_avatar.webp"
+skin_maid_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/georges_leygues/skin_maid_portrait.webp"
+
+/* === 倔强 (l_opini_tre) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_opini_tre/skin_summer_portrait.webp"
+
+/* === 大胆 (le_hardi) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/portrait.webp"
+skin_hot_springs_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/skin_hot_springs_avatar.webp"
+skin_hot_springs_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/le_hardi/skin_hot_springs_portrait.webp"
+
+/* === 无惧 (l_intrepide) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/portrait.webp"
+skin_theme_park_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/skin_theme_park_avatar.webp"
+skin_theme_park_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/l_intrepide/skin_theme_park_portrait.webp"
+
+/* === 瑟堡 (cherbourg) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/portrait.webp"
+skin_theme_park_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/skin_theme_park_avatar.webp"
+skin_theme_park_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/cherbourg/skin_theme_park_portrait.webp"
+
+/* === 诺曼底 (normandie) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/portrait.webp"
+skin_bunny_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/skin_bunny_avatar.webp"
+skin_bunny_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/normandie/skin_bunny_portrait.webp"
+
+/* === 贝亚德 (bayard) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/portrait.webp"
+skin_bunny_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/skin_bunny_avatar.webp"
+skin_bunny_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bayard/skin_bunny_portrait.webp"
+
+/* === 贝亚恩 (bearn) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bearn/skin_summer_portrait.webp"
+
+/* === 贝劳森林 (bois_belleau) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/portrait.webp"
+skin_hot_springs_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/skin_hot_springs_avatar.webp"
+skin_hot_springs_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/bois_belleau/skin_hot_springs_portrait.webp"
+
+/* === 迪凯纳 (duquesne) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/portrait.webp"
+skin_hot_springs_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/skin_hot_springs_avatar.webp"
+skin_hot_springs_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duquesne/skin_hot_springs_portrait.webp"
+
+/* === 迪盖·特鲁因 (duguay_trouin) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/portrait.webp"
+skin_hot_springs_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/skin_hot_springs_avatar.webp"
+skin_hot_springs_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/duguay_trouin/skin_hot_springs_portrait.webp"
+
+/* === 里昂 (lyon) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/portrait.webp"
+skin_sport_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/skin_sport_avatar.webp"
+skin_sport_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/lyon/skin_sport_portrait.webp"
+
+/* === 阿罗芒什 (arromanches) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/portrait.webp"
+skin_theme_park_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/skin_theme_park_avatar.webp"
+skin_theme_park_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arromanches/skin_theme_park_portrait.webp"
+
+/* === 马塞纳 (massena) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/portrait.webp"
+skin_hot_springs_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/skin_hot_springs_avatar.webp"
+skin_hot_springs_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/massena/skin_hot_springs_portrait.webp"
+
+/* === 泛用型布里 (universal_bulin) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/portrait.webp"
+skin_fairy_tale_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/skin_fairy_tale_avatar.webp"
+skin_fairy_tale_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/universal_bulin/skin_fairy_tale_portrait.webp"
+
+/* === 金狮 (gouden_leeuw) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/portrait.webp"
+skin_maid_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/skin_maid_avatar.webp"
+skin_maid_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/gouden_leeuw/skin_maid_portrait.webp"
+
+/* === 三日月 (mikazuki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/portrait.webp"
+skin_halloween_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/skin_halloween_avatar.webp"
+skin_halloween_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mikazuki/skin_halloween_portrait.webp"
+
+/* === 不知火 (shiranui) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shiranui/skin_kai_portrait.webp"
+
+/* === 伊13 (i_13) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/portrait.webp"
+skin_travel_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/skin_travel_avatar.webp"
+skin_travel_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_13/skin_travel_portrait.webp"
+
+/* === 伊14 (i_14) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/portrait.webp"
+skin_spooky_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/skin_spooky_avatar.webp"
+skin_spooky_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_14/skin_spooky_portrait.webp"
+
+/* === 伊168 (i_168) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/portrait.webp"
+skin_festival_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/skin_festival_avatar.webp"
+skin_festival_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_168/skin_festival_portrait.webp"
+
+/* === 伊56 (i_56) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/portrait.webp"
+skin_school_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/skin_school_avatar.webp"
+skin_school_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/i_56/skin_school_portrait.webp"
+
+/* === 伊势 (ise) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ise/skin_kai_portrait.webp"
+
+/* === 凉波 (suzunami) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/portrait.webp"
+skin_theme_park_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/skin_theme_park_avatar.webp"
+skin_theme_park_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzunami/skin_theme_park_portrait.webp"
+
+/* === 凤翔 (houshou) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/portrait.webp"
+skin_festival_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/skin_festival_avatar.webp"
+skin_festival_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/houshou/skin_festival_portrait.webp"
+
+/* === 加古 (kako) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kako/skin_kai_portrait.webp"
+
+/* === 卯月 (uzuki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/portrait.webp"
+skin_sleepy_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/skin_sleepy_avatar.webp"
+skin_sleepy_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uzuki/skin_sleepy_portrait.webp"
+
+/* === 卷波 (makinami) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/portrait.webp"
+skin_school_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/skin_school_avatar.webp"
+skin_school_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/makinami/skin_school_portrait.webp"
+
+/* === 古鹰 (furutaka) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/furutaka/skin_kai_portrait.webp"
+
+/* === 名寄 (nayoro) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/portrait.webp"
+skin_special_exercise_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/skin_special_exercise_avatar.webp"
+skin_special_exercise_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nayoro/skin_special_exercise_portrait.webp"
+
+/* === 响 (hibiki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/portrait.webp"
+skin_new_year_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/skin_new_year_avatar.webp"
+skin_new_year_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hibiki/skin_new_year_portrait.webp"
+
+/* === 夕张 (yuubari) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yuubari/skin_kai_portrait.webp"
+
+/* === 妙风 (taekaze) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/portrait.webp"
+skin_ninja_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/skin_ninja_avatar.webp"
+skin_ninja_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/taekaze/skin_ninja_portrait.webp"
+
+/* === 山风 (yamakaze) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/portrait.webp"
+skin_bunny_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/skin_bunny_avatar.webp"
+skin_bunny_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yamakaze/skin_bunny_portrait.webp"
+
+/* === 川内 (sendai) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/sendai/skin_kai_portrait.webp"
+
+/* === 文月 (fumizuki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/portrait.webp"
+skin_sleepy_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/skin_sleepy_avatar.webp"
+skin_sleepy_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fumizuki/skin_sleepy_portrait.webp"
+
+/* === 日向 (hyuuga) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/hyuuga/skin_kai_portrait.webp"
+
+/* === 朝凪 (asanagi) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asanagi/skin_summer_portrait.webp"
+
+/* === 木津 (kizu) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/portrait.webp"
+skin_special_exercise_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/skin_special_exercise_avatar.webp"
+skin_special_exercise_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kizu/skin_special_exercise_portrait.webp"
+
+/* === 松风 (matsukaze) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/matsukaze/skin_kai_portrait.webp"
+
+/* === 水无濑 (minase) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/portrait.webp"
+skin_ninja_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/skin_ninja_avatar.webp"
+skin_ninja_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/minase/skin_ninja_portrait.webp"
+
+/* === 浅间 (asama) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/portrait.webp"
+skin_ninja_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/skin_ninja_avatar.webp"
+skin_ninja_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/asama/skin_ninja_portrait.webp"
+
+/* === 浦波 (uranami) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/portrait.webp"
+skin_misc_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/skin_misc_avatar.webp"
+skin_misc_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/uranami/skin_misc_portrait.webp"
+
+/* === 清波 (kiyonami) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/portrait.webp"
+skin_christmas_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/skin_christmas_avatar.webp"
+skin_christmas_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kiyonami/skin_christmas_portrait.webp"
+
+/* === 渡良濑 (watarase) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/portrait.webp"
+skin_party_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/skin_party_avatar.webp"
+skin_party_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/watarase/skin_party_portrait.webp"
+
+/* === 满潮 (michishio) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/portrait.webp"
+skin_party_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/skin_party_avatar.webp"
+skin_party_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/michishio/skin_party_portrait.webp"
+
+/* === 由良 (yura) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/portrait.webp"
+skin_bunny_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/skin_bunny_avatar.webp"
+skin_bunny_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/yura/skin_bunny_portrait.webp"
+
+/* === 白雪 (shirayuki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/portrait.webp"
+skin_school_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/skin_school_avatar.webp"
+skin_school_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/shirayuki/skin_school_portrait.webp"
+
+/* === 神风 (kamikaze) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kamikaze/skin_kai_portrait.webp"
+
+/* === 纪伊 (kii) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/kii/skin_summer_portrait.webp"
+
+/* === 绫濑 (ayase) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/portrait.webp"
+skin_home_relaxation_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/skin_home_relaxation_avatar.webp"
+skin_home_relaxation_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ayase/skin_home_relaxation_portrait.webp"
+
+/* === 荒潮 (arashio) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/portrait.webp"
+skin_festival_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/skin_festival_avatar.webp"
+skin_festival_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/arashio/skin_festival_portrait.webp"
+
+/* === 藤波 (fujinami) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/portrait.webp"
+skin_home_relaxation_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/skin_home_relaxation_avatar.webp"
+skin_home_relaxation_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/fujinami/skin_home_relaxation_portrait.webp"
+
+/* === 近江 (oumi) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/portrait.webp"
+skin_ninja_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/skin_ninja_avatar.webp"
+skin_ninja_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/oumi/skin_ninja_portrait.webp"
+
+/* === 那智 (nachi) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nachi/skin_kai_portrait.webp"
+
+/* === 那珂 (naka) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/naka/skin_summer_portrait.webp"
+
+/* === 铃谷 (suzuya) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/portrait.webp"
+skin_hospital_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/skin_hospital_avatar.webp"
+skin_hospital_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/suzuya/skin_hospital_portrait.webp"
+
+/* === 长月 (nagatsuki) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/portrait.webp"
+skin_maid_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/skin_maid_avatar.webp"
+skin_maid_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagatsuki/skin_maid_portrait.webp"
+
+/* === 长良 (nagara) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/portrait.webp"
+skin_spring_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/skin_spring_avatar.webp"
+skin_spring_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/nagara/skin_spring_portrait.webp"
+
+/* === 阿武隈 (abukuma) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/abukuma/skin_kai_portrait.webp"
+
+/* === 陆奥 (mutsu) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/portrait.webp"
+skin_maid_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/skin_maid_avatar.webp"
+skin_maid_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/mutsu/skin_maid_portrait.webp"
+
+/* === 龙凤 (ryuuhou) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/portrait.webp"
+skin_new_year_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/skin_new_year_avatar.webp"
+skin_new_year_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/ryuuhou/skin_new_year_portrait.webp"
+
+/* === U-101 (u_101) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/portrait.webp"
+skin_school_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/skin_school_avatar.webp"
+skin_school_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_101/skin_school_portrait.webp"
+
+/* === U-1206 (u_1206) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/portrait.webp"
+skin_maid_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/skin_maid_avatar.webp"
+skin_maid_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_1206/skin_maid_portrait.webp"
+
+/* === Z16 (z16) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/portrait.webp"
+skin_sport_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/skin_sport_avatar.webp"
+skin_sport_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z16/skin_sport_portrait.webp"
+
+/* === Z25 (z25) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z25/skin_summer_portrait.webp"
+
+/* === Z26 (z26) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/portrait.webp"
+skin_casual_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/skin_casual_avatar.webp"
+skin_casual_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z26/skin_casual_portrait.webp"
+
+/* === 亚尔薇特 (alvitr) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/portrait.webp"
+skin_work_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/skin_work_avatar.webp"
+skin_work_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/alvitr/skin_work_portrait.webp"
+
+/* === 优可可妮 (u_552) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/portrait.webp"
+skin_special_exercise_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/skin_special_exercise_avatar.webp"
+skin_special_exercise_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_552/skin_special_exercise_portrait.webp"
+
+/* === 优妮可欧伊 (u_2501) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/u_2501/skin_summer_portrait.webp"
+
+/* === 卡尔斯鲁厄 (karlsruhe) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/portrait.webp"
+skin_kai_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/skin_kai_avatar.webp"
+skin_kai_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/karlsruhe/skin_kai_portrait.webp"
+
+/* === 埃丝特 (z13) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/portrait.webp"
+skin_work_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/skin_work_avatar.webp"
+skin_work_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z13/skin_work_portrait.webp"
+
+/* === 埃丽莎 (z15) === */
+base_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/avatar.webp"
+base_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/portrait.webp"
+skin_summer_avatar:   "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/skin_summer_avatar.webp"
+skin_summer_portrait: "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/z15/skin_summer_portrait.webp"
