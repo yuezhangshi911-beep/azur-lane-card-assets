@@ -129,6 +129,7 @@ def main() -> None:
 
         used_labels: set[str] = set()
         skins_obj: dict[str, list[str]] = {}
+        promoted_metas: list[dict] = []
         for sk in skins_list:
             av_file = sk.get("avatar", {}).get("file", "")
             pt_file = sk.get("portrait", {}).get("file", "")
@@ -137,6 +138,35 @@ def main() -> None:
             base_label = (sk.get("display_name_cn") or "").strip()
             if not base_label:
                 base_label = re.sub(r"_avatar\.webp$", "", av_file).strip() or "皮肤"
+
+            # Every META shipgirl is an independent individual in faction "META", never a skin of her base counterpart.
+            if faction != "META" and re.search(r"meta", base_label, re.I):
+                meta_zh = base_label
+                if meta_zh in used_primary:
+                    continue
+                used_primary.add(meta_zh)
+                m_main, m_sub, m_rgb, m_mot = FACTION_PALETTE["META"]
+                meta_slug = f"{folder}_meta"
+                meta_aliases = [meta_zh]
+                if en_name:
+                    meta_aliases.append(f"{en_name} META")
+                meta_av_url = BASE_URL + folder + "/" + enc_file(av_file)
+                meta_pt_url = BASE_URL + folder + "/" + enc_file(pt_file)
+                promoted_metas.append({
+                    "slug": meta_slug,
+                    "chars": meta_aliases,
+                    "faction": "META",
+                    "shipClass": ship_class,
+                    "main": m_main,
+                    "sub": m_sub,
+                    "rgb": m_rgb,
+                    "motion": m_mot,
+                    "base": [meta_av_url, meta_pt_url],
+                    "skins": {},
+                })
+                total_sets += 1
+                continue
+
             label = base_label
             idx = 2
             while label in used_labels:
@@ -158,6 +188,7 @@ def main() -> None:
             "base": [enc_file(base_av), enc_file(base_pt)],
             "skins": skins_obj,
         })
+        entries.extend(promoted_metas)
 
     payload = {
         "schema": 1,
