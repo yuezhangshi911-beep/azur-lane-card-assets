@@ -53,8 +53,14 @@ STARTER_OVERRIDES = {
 }
 
 
+IB_NAMES_PATH = Path(r"G:\Kua Ke\_al_scripts\ironblood_names.json")
+SK_NAMES_PATH = Path(r"G:\Kua Ke\_al_scripts\sakura_names.json")
+
+
 def norm_slug(text: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "_", (text or "").lower()).strip("_")
+    s = (text or "").lower().replace("µ", "mu").replace("μ", "mu")
+    s = s.replace("ä", "a").replace("ö", "o").replace("ü", "u").replace("é", "e").replace("è", "e")
+    return re.sub(r"[^a-z0-9]+", "_", s).strip("_")
 
 
 def normalize_faction(raw_faction: str) -> str:
@@ -70,8 +76,23 @@ def enc_file(filename: str) -> str:
     return quote(filename, safe="")
 
 
+def load_unharmonized_overrides() -> dict[str, str]:
+    out: dict[str, str] = {}
+    for p in (IB_NAMES_PATH, SK_NAMES_PATH):
+        if p.exists():
+            data = json.loads(p.read_text(encoding="utf-8"))
+            for en, zh in data.items():
+                if isinstance(zh, str) and zh.strip():
+                    out[norm_slug(en)] = zh.strip()
+    # Explicit base ship overrides when only the µ/META variant appears in the table
+    out.setdefault(norm_slug("Admiral Hipper"), "希佩尔海军上将")
+    out.setdefault(norm_slug("Prinz Eugen"), "欧根亲王")
+    return out
+
+
 def main() -> None:
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    unharm_by_slug = load_unharmonized_overrides()
     csv_by_zh: dict[str, dict[str, str]] = {}
     csv_by_slug: dict[str, dict[str, str]] = {}
     zh_counts: dict[str, int] = {}
@@ -99,9 +120,16 @@ def main() -> None:
         faction = normalize_faction(csv_row.get("阵营", ""))
         ship_class = (csv_row.get("舰种") or "").strip()
 
-        zh_name = raw_zh_name
-        if zh_counts.get(raw_zh_name, 0) > 1 or zh_name in used_primary:
-            zh_name = f"{raw_zh_name}（{faction}）"
+        # Prefer unharmonized Iron Blood / Sakura Empire name (strict μ-preserving match)
+        zh_name = (
+            unharm_by_slug.get(norm_slug(folder))
+            or unharm_by_slug.get(norm_slug(char_slug))
+            or unharm_by_slug.get(norm_slug(en_name))
+            or (csv_row.get("中文名") or "").strip()
+            or raw_zh_name
+        )
+        if zh_counts.get(zh_name, 0) > 1 or zh_name in used_primary:
+            zh_name = f"{zh_name}（{faction}）"
         used_primary.add(zh_name)
 
         ov = STARTER_OVERRIDES.get(raw_zh_name) if zh_name == raw_zh_name else None
