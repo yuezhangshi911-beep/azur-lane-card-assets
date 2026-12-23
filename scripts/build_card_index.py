@@ -3,6 +3,7 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 
 LIB_ROOT = Path(r"G:\Kua Ke\碧蓝航线_角色卡图库")
 MANIFEST_PATH = LIB_ROOT / "assets_manifest.json"
@@ -32,72 +33,28 @@ STARTER_OVERRIDES = {
     "企业": {
         "aliases": ["企业", "Enterprise"],
         "palette": ("#5aa0e8", "#b8d9fa", "90, 160, 232", "#4e8ed1"),
-        "skin_names": {
-            "bluray": "蓝光限定", "christmas": "圣诞", "hot_springs": "温泉",
-            "party": "礼服", "race_queen": "赛车女郎", "roadtrip": "兜风",
-            "spring": "旗袍", "summer": "泳装", "travel": "旅行",
-            "wedding": "婚纱", "meta": "META",
-        },
     },
     "贝尔法斯特": {
         "aliases": ["贝尔法斯特", "Belfast", "贝法"],
         "palette": ("#7ab8f5", "#dceeff", "122, 184, 245", "#6aa5de"),
-        "skin_names": {
-            "bluray": "蓝光限定", "casual": "常服", "kai": "改造",
-            "new_year": "和服", "party": "礼服", "pizza": "披萨店",
-            "spring": "旗袍", "theme_park": "游乐园", "wedding": "婚纱",
-        },
     },
     "赤城": {
         "aliases": ["赤城", "Akagi", "凰"],
         "palette": ("#e05269", "#ffb8c4", "224, 82, 105", "#c9475d"),
-        "skin_names": {
-            "new_year": "和服", "new_year2": "正月新装", "party": "礼服",
-            "spring": "旗袍", "summer": "泳装", "wedding": "婚纱",
-            "meta": "META", "polaris_poster": "偶像",
-        },
     },
     "欧根亲王": {
         "aliases": ["欧根亲王", "Prinz Eugen", "欧根"],
         "palette": ("#d15872", "#f2bcc8", "209, 88, 114", "#ba4c64"),
-        "skin_names": {
-            "bunny": "兔女郎", "maid": "女仆", "new_year": "和服",
-            "party": "礼服", "race_queen": "赛车女郎", "sport": "运动服",
-            "summer": "泳装", "summer_old": "旧版泳装", "wedding": "婚纱",
-        },
     },
     "拉菲": {
         "aliases": ["拉菲", "Laffey"],
         "palette": ("#94b8f2", "#ffd6e7", "148, 184, 242", "#84a6db"),
-        "skin_names": {
-            "bilibili": "联动礼服", "bluray": "蓝光限定", "bluray2": "蓝光二期",
-            "co_co": "奶茶店", "idol": "偶像", "kfc": "快餐店",
-            "kai": "改造", "new_year": "和服", "original_jpg": "初版立绘JPG",
-            "original": "初版立绘", "party": "礼服", "rpg": "冒险者",
-            "spring": "旗袍", "wedding": "婚纱",
-        },
     },
 }
 
-SKIN_LABEL_MAP = {
-    "wedding": "婚纱", "spring": "旗袍", "spring2": "旗袍二期", "summer": "泳装",
-    "summer_old": "旧版泳装", "summer2": "泳装二期", "party": "礼服", "party2": "礼服二期",
-    "kai": "改造", "new_year": "和服", "new_year2": "正月新装", "casual": "常服",
-    "casual2": "常服二期", "maid": "女仆", "school": "校服", "race_queen": "赛车女郎",
-    "idol": "偶像", "polaris_poster": "偶像", "christmas": "圣诞", "bunny": "兔女郎",
-    "festival": "祭典", "original": "初版立绘", "original_jpg": "初版立绘JPG",
-    "theme_park": "游乐园", "sport": "运动服", "halloween": "万圣节",
-    "bluray": "蓝光限定", "bluray2": "蓝光二期", "home_relaxation": "居家",
-    "rpg": "冒险者", "work": "职装", "travel": "旅行", "special_exercise": "特训",
-    "hot_springs": "温泉", "bilibili": "联动礼服", "co_co": "奶茶店",
-    "fairy_tale": "童话", "hospital": "护士", "vampire": "吸血鬼", "meta": "META",
-    "ninja": "忍者", "prison": "狱警", "roadtrip": "兜风", "pizza": "披萨店",
-    "kfc": "快餐店", "baby": "幼年形态", "baby_casual": "幼年常服",
-    "baby_school": "幼年校服", "teen": "少女形态", "dark": "暗黑风",
-    "pajamas": "睡衣", "valentine": "情人节", "sleepwear": "居家睡衣",
-    "chinese_new_year": "新春旗袍", "anniversary": "周年礼服", "concert": "音乐会",
-    "cafe": "咖啡馆", "cowgirl": "西部牛仔", "spy": "特工",
-}
+
+def norm_slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", (text or "").lower()).strip("_")
 
 
 def normalize_faction(raw_faction: str) -> str:
@@ -109,22 +66,8 @@ def normalize_faction(raw_faction: str) -> str:
     return f
 
 
-def resolve_skin_label(zh_name: str, slug: str, used: set[str]) -> str:
-    ov = STARTER_OVERRIDES.get(zh_name, {}).get("skin_names", {})
-    base_label = ov.get(slug) or SKIN_LABEL_MAP.get(slug)
-    if not base_label:
-        base_label = re.sub(r"_+", " ", slug).strip().title() or "皮肤"
-    label = base_label
-    idx = 2
-    while label in used:
-        label = f"{base_label}{idx}"
-        idx += 1
-    used.add(label)
-    return label
-
-
-def norm_slug(text: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "_", (text or "").lower()).strip("_")
+def enc_file(filename: str) -> str:
+    return quote(filename, safe="")
 
 
 def main() -> None:
@@ -147,7 +90,11 @@ def main() -> None:
     for char_slug, info in manifest.get("characters", {}).items():
         raw_zh_name = info["zh_name"].strip()
         folder = info.get("folder", char_slug).strip()
-        csv_row = csv_by_slug.get(norm_slug(folder)) or csv_by_slug.get(norm_slug(char_slug)) or csv_by_zh.get(raw_zh_name, {})
+        csv_row = (
+            csv_by_slug.get(norm_slug(folder))
+            or csv_by_slug.get(norm_slug(char_slug))
+            or csv_by_zh.get(raw_zh_name, {})
+        )
         en_name = (csv_row.get("英文名") or "").strip()
         faction = normalize_faction(csv_row.get("阵营", ""))
         ship_class = (csv_row.get("舰种") or "").strip()
@@ -169,21 +116,34 @@ def main() -> None:
                 faction, ("#5aa0e8", "#b8d9fa", "90, 160, 232", "#4e8ed1")
             )
 
-        base = info.get("base", {})
-        base_av = base.get("avatar", {}).get("file", "avatar.webp")
-        base_pt = base.get("portrait", {}).get("file", "portrait.webp")
-        total_sets += 1
+        base = info.get("base") or {}
+        skins_list = info.get("skins") or []
+        base_av = (base.get("avatar") or {}).get("file", "")
+        base_pt = (base.get("portrait") or {}).get("file", "")
+        if (not base_av or not base_pt) and skins_list:
+            first_sk = skins_list[0]
+            base_av = base_av or (first_sk.get("avatar") or {}).get("file", "")
+            base_pt = base_pt or (first_sk.get("portrait") or {}).get("file", "")
+        if base_av and base_pt:
+            total_sets += 1
 
         used_labels: set[str] = set()
         skins_obj: dict[str, list[str]] = {}
-        for sk in info.get("skins", []):
+        for sk in skins_list:
             av_file = sk.get("avatar", {}).get("file", "")
             pt_file = sk.get("portrait", {}).get("file", "")
             if not av_file or not pt_file:
                 continue
-            skin_slug = re.sub(r"^skin_|_avatar\.webp$", "", av_file)
-            label = resolve_skin_label(zh_name, skin_slug, used_labels)
-            skins_obj[label] = [av_file, pt_file]
+            base_label = (sk.get("display_name_cn") or "").strip()
+            if not base_label:
+                base_label = re.sub(r"_avatar\.webp$", "", av_file).strip() or "皮肤"
+            label = base_label
+            idx = 2
+            while label in used_labels:
+                label = f"{base_label} {idx}"
+                idx += 1
+            used_labels.add(label)
+            skins_obj[label] = [enc_file(av_file), enc_file(pt_file)]
             total_sets += 1
 
         entries.append({
@@ -195,7 +155,7 @@ def main() -> None:
             "sub": sub_c,
             "rgb": rgb_c,
             "motion": mot_c,
-            "base": [base_av, base_pt],
+            "base": [enc_file(base_av), enc_file(base_pt)],
             "skins": skins_obj,
         })
 
