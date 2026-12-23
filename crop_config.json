@@ -1,0 +1,2037 @@
+[
+  {
+    "index": 1,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "Enterprise.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\Enterprise.png",
+    "orig_size": [
+      1500,
+      2040
+    ],
+    "orig_bytes": 1630070,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": true,
+    "avatar_file": "企业_avatar.webp",
+    "portrait_file": "企业_portrait.webp",
+    "crop_box": [
+      518,
+      561,
+      876,
+      1009
+    ],
+    "avatar_bytes": 20236,
+    "avatar_q": 86,
+    "portrait_size": [
+      1176,
+      1600
+    ],
+    "portrait_bytes": 276978,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E4%BC%81%E4%B8%9A_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E4%BC%81%E4%B8%9A_portrait.webp",
+    "old_avatar_file": "avatar.webp",
+    "old_portrait_file": "portrait.webp",
+    "display_name_cn": "企业"
+  },
+  {
+    "index": 2,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseBluray.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseBluray.png",
+    "orig_size": [
+      1883,
+      2048
+    ],
+    "orig_bytes": 2870317,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "翱翔的自由之翼_avatar.webp",
+    "portrait_file": "翱翔的自由之翼_portrait.webp",
+    "crop_box": [
+      521,
+      532,
+      946,
+      1064
+    ],
+    "avatar_bytes": 24234,
+    "avatar_q": 86,
+    "portrait_size": [
+      1471,
+      1600
+    ],
+    "portrait_bytes": 356474,
+    "portrait_q": 62,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E7%BF%B1%E7%BF%94%E7%9A%84%E8%87%AA%E7%94%B1%E4%B9%8B%E7%BF%BC_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E7%BF%B1%E7%BF%94%E7%9A%84%E8%87%AA%E7%94%B1%E4%B9%8B%E7%BF%BC_portrait.webp",
+    "old_avatar_file": "skin_bluray_avatar.webp",
+    "old_portrait_file": "skin_bluray_portrait.webp",
+    "display_name_cn": "翱翔的自由之翼"
+  },
+  {
+    "index": 3,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseChristmas.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseChristmas.png",
+    "orig_size": [
+      1221,
+      1280
+    ],
+    "orig_bytes": 1822618,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "驯鹿之主_avatar.webp",
+    "portrait_file": "驯鹿之主_portrait.webp",
+    "crop_box": [
+      373,
+      0,
+      720,
+      434
+    ],
+    "avatar_bytes": 21858,
+    "avatar_q": 86,
+    "portrait_size": [
+      1221,
+      1280
+    ],
+    "portrait_bytes": 334848,
+    "portrait_q": 76,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E9%A9%AF%E9%B9%BF%E4%B9%8B%E4%B8%BB_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E9%A9%AF%E9%B9%BF%E4%B9%8B%E4%B8%BB_portrait.webp",
+    "old_avatar_file": "skin_christmas_avatar.webp",
+    "old_portrait_file": "skin_christmas_portrait.webp",
+    "display_name_cn": "驯鹿之主"
+  },
+  {
+    "index": 4,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseHot_Springs.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseHot_Springs.png",
+    "orig_size": [
+      2048,
+      1180
+    ],
+    "orig_bytes": 3246515,
+    "has_transparent_bg": false,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "晴空浴后_avatar.webp",
+    "portrait_file": "晴空浴后_portrait.webp",
+    "crop_box": [
+      510,
+      165,
+      888,
+      637
+    ],
+    "avatar_bytes": 13338,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      922
+    ],
+    "portrait_bytes": 216598,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E6%99%B4%E7%A9%BA%E6%B5%B4%E5%90%8E_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E6%99%B4%E7%A9%BA%E6%B5%B4%E5%90%8E_portrait.webp",
+    "old_avatar_file": "skin_hot_springs_avatar.webp",
+    "old_portrait_file": "skin_hot_springs_portrait.webp",
+    "display_name_cn": "晴空浴后"
+  },
+  {
+    "index": 5,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterprisePartyWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterprisePartyWithoutBG.png",
+    "orig_size": [
+      1152,
+      1266
+    ],
+    "orig_bytes": 1269720,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "英雄的礼服_avatar.webp",
+    "portrait_file": "英雄的礼服_portrait.webp",
+    "crop_box": [
+      556,
+      0,
+      896,
+      425
+    ],
+    "avatar_bytes": 18516,
+    "avatar_q": 86,
+    "portrait_size": [
+      1152,
+      1266
+    ],
+    "portrait_bytes": 209738,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E8%8B%B1%E9%9B%84%E7%9A%84%E7%A4%BC%E6%9C%8D_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E8%8B%B1%E9%9B%84%E7%9A%84%E7%A4%BC%E6%9C%8D_portrait.webp",
+    "old_avatar_file": "skin_party_avatar.webp",
+    "old_portrait_file": "skin_party_portrait.webp",
+    "display_name_cn": "英雄的礼服"
+  },
+  {
+    "index": 6,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseRaceQueenWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseRaceQueenWithoutBG.png",
+    "orig_size": [
+      1621,
+      2015
+    ],
+    "orig_bytes": 1831875,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "Wind Catcher_avatar.webp",
+    "portrait_file": "Wind Catcher_portrait.webp",
+    "crop_box": [
+      405,
+      342,
+      823,
+      865
+    ],
+    "avatar_bytes": 16694,
+    "avatar_q": 86,
+    "portrait_size": [
+      1287,
+      1600
+    ],
+    "portrait_bytes": 234330,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/Wind%20Catcher_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/Wind%20Catcher_portrait.webp",
+    "old_avatar_file": "skin_race_queen_avatar.webp",
+    "old_portrait_file": "skin_race_queen_portrait.webp",
+    "display_name_cn": "Wind Catcher"
+  },
+  {
+    "index": 7,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseRoadtrip.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseRoadtrip.png",
+    "orig_size": [
+      1088,
+      1400
+    ],
+    "orig_bytes": 1546411,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "Anniversary Drive！_avatar.webp",
+    "portrait_file": "Anniversary Drive！_portrait.webp",
+    "crop_box": [
+      365,
+      70,
+      678,
+      462
+    ],
+    "avatar_bytes": 24502,
+    "avatar_q": 86,
+    "portrait_size": [
+      1088,
+      1400
+    ],
+    "portrait_bytes": 297214,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/Anniversary%20Drive%EF%BC%81_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/Anniversary%20Drive%EF%BC%81_portrait.webp",
+    "old_avatar_file": "skin_roadtrip_avatar.webp",
+    "old_portrait_file": "skin_roadtrip_portrait.webp",
+    "display_name_cn": "Anniversary Drive！"
+  },
+  {
+    "index": 8,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseSpring.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseSpring.png",
+    "orig_size": [
+      873,
+      1299
+    ],
+    "orig_bytes": 1031447,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "傲春之牡丹_avatar.webp",
+    "portrait_file": "傲春之牡丹_portrait.webp",
+    "crop_box": [
+      254,
+      181,
+      565,
+      570
+    ],
+    "avatar_bytes": 19640,
+    "avatar_q": 86,
+    "portrait_size": [
+      873,
+      1299
+    ],
+    "portrait_bytes": 230450,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E5%82%B2%E6%98%A5%E4%B9%8B%E7%89%A1%E4%B8%B9_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E5%82%B2%E6%98%A5%E4%B9%8B%E7%89%A1%E4%B8%B9_portrait.webp",
+    "old_avatar_file": "skin_spring_avatar.webp",
+    "old_portrait_file": "skin_spring_portrait.webp",
+    "display_name_cn": "傲春之牡丹"
+  },
+  {
+    "index": 9,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseSummerWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseSummerWithoutBG.png",
+    "orig_size": [
+      1426,
+      2047
+    ],
+    "orig_bytes": 2084214,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "天际的潜水者_avatar.webp",
+    "portrait_file": "天际的潜水者_portrait.webp",
+    "crop_box": [
+      146,
+      0,
+      699,
+      692
+    ],
+    "avatar_bytes": 24060,
+    "avatar_q": 86,
+    "portrait_size": [
+      1115,
+      1600
+    ],
+    "portrait_bytes": 304054,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85_portrait.webp",
+    "old_avatar_file": "skin_summer_avatar.webp",
+    "old_portrait_file": "skin_summer_portrait.webp",
+    "display_name_cn": "天际的潜水者"
+  },
+  {
+    "index": 10,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseTravelWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseTravelWithoutBG.png",
+    "orig_size": [
+      883,
+      1729
+    ],
+    "orig_bytes": 1216652,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "旅行的启程_avatar.webp",
+    "portrait_file": "旅行的启程_portrait.webp",
+    "crop_box": [
+      7,
+      0,
+      471,
+      581
+    ],
+    "avatar_bytes": 21704,
+    "avatar_q": 86,
+    "portrait_size": [
+      817,
+      1600
+    ],
+    "portrait_bytes": 211210,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E6%97%85%E8%A1%8C%E7%9A%84%E5%90%AF%E7%A8%8B_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E6%97%85%E8%A1%8C%E7%9A%84%E5%90%AF%E7%A8%8B_portrait.webp",
+    "old_avatar_file": "skin_travel_avatar.webp",
+    "old_portrait_file": "skin_travel_portrait.webp",
+    "display_name_cn": "旅行的启程"
+  },
+  {
+    "index": 11,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "EnterpriseWedding.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\EnterpriseWedding.png",
+    "orig_size": [
+      955,
+      1440
+    ],
+    "orig_bytes": 1124750,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "誓约的星光_avatar.webp",
+    "portrait_file": "誓约的星光_portrait.webp",
+    "crop_box": [
+      386,
+      386,
+      586,
+      636
+    ],
+    "avatar_bytes": 13396,
+    "avatar_q": 86,
+    "portrait_size": [
+      955,
+      1440
+    ],
+    "portrait_bytes": 204102,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E8%AA%93%E7%BA%A6%E7%9A%84%E6%98%9F%E5%85%89_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E8%AA%93%E7%BA%A6%E7%9A%84%E6%98%9F%E5%85%89_portrait.webp",
+    "old_avatar_file": "skin_wedding_avatar.webp",
+    "old_portrait_file": "skin_wedding_portrait.webp",
+    "display_name_cn": "誓约的星光"
+  },
+  {
+    "index": 12,
+    "zh_name": "企业",
+    "char_slug": "enterprise",
+    "source_folder": "Enterprise",
+    "source_file": "Enterprise_META.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Enterprise\\Enterprise_META.png",
+    "orig_size": [
+      1891,
+      2048
+    ],
+    "orig_bytes": 3247521,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "企业·META_avatar.webp",
+    "portrait_file": "企业·META_portrait.webp",
+    "crop_box": [
+      957,
+      450,
+      1349,
+      941
+    ],
+    "avatar_bytes": 16340,
+    "avatar_q": 86,
+    "portrait_size": [
+      1477,
+      1600
+    ],
+    "portrait_bytes": 336556,
+    "portrait_q": 82,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E4%BC%81%E4%B8%9A%C2%B7META_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/enterprise/%E4%BC%81%E4%B8%9A%C2%B7META_portrait.webp",
+    "old_avatar_file": "skin_meta_avatar.webp",
+    "old_portrait_file": "skin_meta_portrait.webp",
+    "display_name_cn": "企业·META"
+  },
+  {
+    "index": 13,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "Belfast.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\Belfast.png",
+    "orig_size": [
+      790,
+      1023
+    ],
+    "orig_bytes": 697072,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": true,
+    "avatar_file": "贝尔法斯特_avatar.webp",
+    "portrait_file": "贝尔法斯特_portrait.webp",
+    "crop_box": [
+      280,
+      0,
+      556,
+      346
+    ],
+    "avatar_bytes": 18734,
+    "avatar_q": 86,
+    "portrait_size": [
+      790,
+      1023
+    ],
+    "portrait_bytes": 148648,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E8%B4%9D%E5%B0%94%E6%B3%95%E6%96%AF%E7%89%B9_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E8%B4%9D%E5%B0%94%E6%B3%95%E6%96%AF%E7%89%B9_portrait.webp",
+    "old_avatar_file": "avatar.webp",
+    "old_portrait_file": "portrait.webp",
+    "display_name_cn": "贝尔法斯特"
+  },
+  {
+    "index": 14,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastBluray.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastBluray.png",
+    "orig_size": [
+      2048,
+      1310
+    ],
+    "orig_bytes": 1292203,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "凛冽的钢之从者_avatar.webp",
+    "portrait_file": "凛冽的钢之从者_portrait.webp",
+    "crop_box": [
+      1061,
+      39,
+      1437,
+      510
+    ],
+    "avatar_bytes": 19102,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1023
+    ],
+    "portrait_bytes": 290816,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%87%9B%E5%86%BD%E7%9A%84%E9%92%A2%E4%B9%8B%E4%BB%8E%E8%80%85_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%87%9B%E5%86%BD%E7%9A%84%E9%92%A2%E4%B9%8B%E4%BB%8E%E8%80%85_portrait.webp",
+    "old_avatar_file": "skin_bluray_avatar.webp",
+    "old_portrait_file": "skin_bluray_portrait.webp",
+    "display_name_cn": "凛冽的钢之从者"
+  },
+  {
+    "index": 15,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastCasual.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastCasual.png",
+    "orig_size": [
+      896,
+      1199
+    ],
+    "orig_bytes": 596516,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "女仆长的购物日_avatar.webp",
+    "portrait_file": "女仆长的购物日_portrait.webp",
+    "crop_box": [
+      256,
+      0,
+      565,
+      387
+    ],
+    "avatar_bytes": 15708,
+    "avatar_q": 86,
+    "portrait_size": [
+      896,
+      1199
+    ],
+    "portrait_bytes": 148362,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%A5%B3%E4%BB%86%E9%95%BF%E7%9A%84%E8%B4%AD%E7%89%A9%E6%97%A5_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%A5%B3%E4%BB%86%E9%95%BF%E7%9A%84%E8%B4%AD%E7%89%A9%E6%97%A5_portrait.webp",
+    "old_avatar_file": "skin_casual_avatar.webp",
+    "old_portrait_file": "skin_casual_portrait.webp",
+    "display_name_cn": "女仆长的购物日"
+  },
+  {
+    "index": 16,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastKaiWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastKaiWithoutBG.png",
+    "orig_size": [
+      2048,
+      1175
+    ],
+    "orig_bytes": 1801619,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "改造_avatar.webp",
+    "portrait_file": "改造_portrait.webp",
+    "crop_box": [
+      885,
+      7,
+      1275,
+      495
+    ],
+    "avatar_bytes": 13262,
+    "avatar_q": 92,
+    "portrait_size": [
+      1600,
+      918
+    ],
+    "portrait_bytes": 256020,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E6%94%B9%E9%80%A0_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E6%94%B9%E9%80%A0_portrait.webp",
+    "old_avatar_file": "skin_kai_avatar.webp",
+    "old_portrait_file": "skin_kai_portrait.webp",
+    "display_name_cn": "改造"
+  },
+  {
+    "index": 17,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastNew_Year.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastNew_Year.png",
+    "orig_size": [
+      1918,
+      2048
+    ],
+    "orig_bytes": 2372202,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "倾城之华扇_avatar.webp",
+    "portrait_file": "倾城之华扇_portrait.webp",
+    "crop_box": [
+      562,
+      0,
+      1113,
+      689
+    ],
+    "avatar_bytes": 17714,
+    "avatar_q": 86,
+    "portrait_size": [
+      1498,
+      1600
+    ],
+    "portrait_bytes": 304764,
+    "portrait_q": 82,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%80%BE%E5%9F%8E%E4%B9%8B%E5%8D%8E%E6%89%87_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%80%BE%E5%9F%8E%E4%B9%8B%E5%8D%8E%E6%89%87_portrait.webp",
+    "old_avatar_file": "skin_new_year_avatar.webp",
+    "old_portrait_file": "skin_new_year_portrait.webp",
+    "display_name_cn": "倾城之华扇"
+  },
+  {
+    "index": 18,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastParty.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastParty.png",
+    "orig_size": [
+      1399,
+      1260
+    ],
+    "orig_bytes": 1008825,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "优雅而高贵的从者_avatar.webp",
+    "portrait_file": "优雅而高贵的从者_portrait.webp",
+    "crop_box": [
+      568,
+      0,
+      893,
+      407
+    ],
+    "avatar_bytes": 16406,
+    "avatar_q": 86,
+    "portrait_size": [
+      1399,
+      1260
+    ],
+    "portrait_bytes": 352730,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E4%BC%98%E9%9B%85%E8%80%8C%E9%AB%98%E8%B4%B5%E7%9A%84%E4%BB%8E%E8%80%85_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E4%BC%98%E9%9B%85%E8%80%8C%E9%AB%98%E8%B4%B5%E7%9A%84%E4%BB%8E%E8%80%85_portrait.webp",
+    "old_avatar_file": "skin_party_avatar.webp",
+    "old_portrait_file": "skin_party_portrait.webp",
+    "display_name_cn": "优雅而高贵的从者"
+  },
+  {
+    "index": 19,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastPizza.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastPizza.png",
+    "orig_size": [
+      1359,
+      1400
+    ],
+    "orig_bytes": 2475463,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "完美的代理店长_avatar.webp",
+    "portrait_file": "完美的代理店长_portrait.webp",
+    "crop_box": [
+      432,
+      56,
+      790,
+      504
+    ],
+    "avatar_bytes": 20346,
+    "avatar_q": 86,
+    "portrait_size": [
+      1359,
+      1400
+    ],
+    "portrait_bytes": 315892,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%AE%8C%E7%BE%8E%E7%9A%84%E4%BB%A3%E7%90%86%E5%BA%97%E9%95%BF_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%AE%8C%E7%BE%8E%E7%9A%84%E4%BB%A3%E7%90%86%E5%BA%97%E9%95%BF_portrait.webp",
+    "old_avatar_file": "skin_pizza_avatar.webp",
+    "old_portrait_file": "skin_pizza_portrait.webp",
+    "display_name_cn": "完美的代理店长"
+  },
+  {
+    "index": 20,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastSpring.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastSpring.png",
+    "orig_size": [
+      808,
+      1199
+    ],
+    "orig_bytes": 825923,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "彩云之玫瑰_avatar.webp",
+    "portrait_file": "彩云之玫瑰_portrait.webp",
+    "crop_box": [
+      273,
+      0,
+      589,
+      395
+    ],
+    "avatar_bytes": 18356,
+    "avatar_q": 86,
+    "portrait_size": [
+      808,
+      1199
+    ],
+    "portrait_bytes": 149272,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%BD%A9%E4%BA%91%E4%B9%8B%E7%8E%AB%E7%91%B0_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%BD%A9%E4%BA%91%E4%B9%8B%E7%8E%AB%E7%91%B0_portrait.webp",
+    "old_avatar_file": "skin_spring_avatar.webp",
+    "old_portrait_file": "skin_spring_portrait.webp",
+    "display_name_cn": "彩云之玫瑰"
+  },
+  {
+    "index": 21,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastTheme_ParkWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastTheme_ParkWithoutBG.png",
+    "orig_size": [
+      2042,
+      1824
+    ],
+    "orig_bytes": 1927147,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "至福的侍奉_avatar.webp",
+    "portrait_file": "至福的侍奉_portrait.webp",
+    "crop_box": [
+      508,
+      0,
+      1000,
+      616
+    ],
+    "avatar_bytes": 15604,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1429
+    ],
+    "portrait_bytes": 267256,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E8%87%B3%E7%A6%8F%E7%9A%84%E4%BE%8D%E5%A5%89_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E8%87%B3%E7%A6%8F%E7%9A%84%E4%BE%8D%E5%A5%89_portrait.webp",
+    "old_avatar_file": "skin_theme_park_avatar.webp",
+    "old_portrait_file": "skin_theme_park_portrait.webp",
+    "display_name_cn": "至福的侍奉"
+  },
+  {
+    "index": 22,
+    "zh_name": "贝尔法斯特",
+    "char_slug": "belfast",
+    "source_folder": "Belfast",
+    "source_file": "BelfastWedding.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Belfast\\BelfastWedding.png",
+    "orig_size": [
+      1800,
+      1356
+    ],
+    "orig_bytes": 1546780,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "克拉达的誓约_avatar.webp",
+    "portrait_file": "克拉达的誓约_portrait.webp",
+    "crop_box": [
+      311,
+      40,
+      680,
+      501
+    ],
+    "avatar_bytes": 27190,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1205
+    ],
+    "portrait_bytes": 346524,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%85%8B%E6%8B%89%E8%BE%BE%E7%9A%84%E8%AA%93%E7%BA%A6_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/belfast/%E5%85%8B%E6%8B%89%E8%BE%BE%E7%9A%84%E8%AA%93%E7%BA%A6_portrait.webp",
+    "old_avatar_file": "skin_wedding_avatar.webp",
+    "old_portrait_file": "skin_wedding_portrait.webp",
+    "display_name_cn": "克拉达的誓约"
+  },
+  {
+    "index": 23,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "Akagi.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\Akagi.png",
+    "orig_size": [
+      2048,
+      2032
+    ],
+    "orig_bytes": 1051940,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": true,
+    "avatar_file": "赤城_avatar.webp",
+    "portrait_file": "赤城_portrait.webp",
+    "crop_box": [
+      841,
+      142,
+      1328,
+      751
+    ],
+    "avatar_bytes": 16762,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1588
+    ],
+    "portrait_bytes": 241232,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E8%B5%A4%E5%9F%8E_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E8%B5%A4%E5%9F%8E_portrait.webp",
+    "old_avatar_file": "avatar.webp",
+    "old_portrait_file": "portrait.webp",
+    "display_name_cn": "赤城"
+  },
+  {
+    "index": 24,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "AkagiNew_Year.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\AkagiNew_Year.png",
+    "orig_size": [
+      683,
+      1024
+    ],
+    "orig_bytes": 894846,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "梅与雪_avatar.webp",
+    "portrait_file": "梅与雪_portrait.webp",
+    "crop_box": [
+      151,
+      0,
+      423,
+      341
+    ],
+    "avatar_bytes": 17450,
+    "avatar_q": 86,
+    "portrait_size": [
+      683,
+      1024
+    ],
+    "portrait_bytes": 175272,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%A2%85%E4%B8%8E%E9%9B%AA_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%A2%85%E4%B8%8E%E9%9B%AA_portrait.webp",
+    "old_avatar_file": "skin_new_year_avatar.webp",
+    "old_portrait_file": "skin_new_year_portrait.webp",
+    "display_name_cn": "梅与雪"
+  },
+  {
+    "index": 25,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "AkagiNew_Year2WithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\AkagiNew_Year2WithoutBG.png",
+    "orig_size": [
+      1378,
+      1580
+    ],
+    "orig_bytes": 1540271,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "路边的甜蜜_avatar.webp",
+    "portrait_file": "路边的甜蜜_portrait.webp",
+    "crop_box": [
+      557,
+      0,
+      985,
+      535
+    ],
+    "avatar_bytes": 17600,
+    "avatar_q": 92,
+    "portrait_size": [
+      1378,
+      1580
+    ],
+    "portrait_bytes": 234110,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E8%B7%AF%E8%BE%B9%E7%9A%84%E7%94%9C%E8%9C%9C_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E8%B7%AF%E8%BE%B9%E7%9A%84%E7%94%9C%E8%9C%9C_portrait.webp",
+    "old_avatar_file": "skin_new_year2_avatar.webp",
+    "old_portrait_file": "skin_new_year2_portrait.webp",
+    "display_name_cn": "路边的甜蜜"
+  },
+  {
+    "index": 26,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "AkagiParty.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\AkagiParty.png",
+    "orig_size": [
+      1742,
+      2048
+    ],
+    "orig_bytes": 1859075,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "朱娟余醺_avatar.webp",
+    "portrait_file": "朱娟余醺_portrait.webp",
+    "crop_box": [
+      659,
+      409,
+      1117,
+      982
+    ],
+    "avatar_bytes": 11542,
+    "avatar_q": 86,
+    "portrait_size": [
+      1361,
+      1600
+    ],
+    "portrait_bytes": 266588,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%9C%B1%E5%A8%9F%E4%BD%99%E9%86%BA_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%9C%B1%E5%A8%9F%E4%BD%99%E9%86%BA_portrait.webp",
+    "old_avatar_file": "skin_party_avatar.webp",
+    "old_portrait_file": "skin_party_portrait.webp",
+    "display_name_cn": "朱娟余醺"
+  },
+  {
+    "index": 27,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "AkagiSpringWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\AkagiSpringWithoutBG.png",
+    "orig_size": [
+      1920,
+      1568
+    ],
+    "orig_bytes": 1985008,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "朝凰来仪_avatar.webp",
+    "portrait_file": "朝凰来仪_portrait.webp",
+    "crop_box": [
+      999,
+      0,
+      1507,
+      635
+    ],
+    "avatar_bytes": 17152,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1307
+    ],
+    "portrait_bytes": 315330,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%9C%9D%E5%87%B0%E6%9D%A5%E4%BB%AA_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%9C%9D%E5%87%B0%E6%9D%A5%E4%BB%AA_portrait.webp",
+    "old_avatar_file": "skin_spring_avatar.webp",
+    "old_portrait_file": "skin_spring_portrait.webp",
+    "display_name_cn": "朝凰来仪"
+  },
+  {
+    "index": 28,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "AkagiSummer.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\AkagiSummer.png",
+    "orig_size": [
+      946,
+      1024
+    ],
+    "orig_bytes": 782401,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "乐园的彼岸花_avatar.webp",
+    "portrait_file": "乐园的彼岸花_portrait.webp",
+    "crop_box": [
+      420,
+      0,
+      697,
+      347
+    ],
+    "avatar_bytes": 19320,
+    "avatar_q": 86,
+    "portrait_size": [
+      946,
+      1024
+    ],
+    "portrait_bytes": 146884,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E4%B9%90%E5%9B%AD%E7%9A%84%E5%BD%BC%E5%B2%B8%E8%8A%B1_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E4%B9%90%E5%9B%AD%E7%9A%84%E5%BD%BC%E5%B2%B8%E8%8A%B1_portrait.webp",
+    "old_avatar_file": "skin_summer_avatar.webp",
+    "old_portrait_file": "skin_summer_portrait.webp",
+    "display_name_cn": "乐园的彼岸花"
+  },
+  {
+    "index": 29,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "AkagiWedding.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\AkagiWedding.png",
+    "orig_size": [
+      647,
+      1024
+    ],
+    "orig_bytes": 837533,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "深红的虞美人_avatar.webp",
+    "portrait_file": "深红的虞美人_portrait.webp",
+    "crop_box": [
+      208,
+      0,
+      485,
+      347
+    ],
+    "avatar_bytes": 25868,
+    "avatar_q": 86,
+    "portrait_size": [
+      647,
+      1024
+    ],
+    "portrait_bytes": 154666,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%B7%B1%E7%BA%A2%E7%9A%84%E8%99%9E%E7%BE%8E%E4%BA%BA_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E6%B7%B1%E7%BA%A2%E7%9A%84%E8%99%9E%E7%BE%8E%E4%BA%BA_portrait.webp",
+    "old_avatar_file": "skin_wedding_avatar.webp",
+    "old_portrait_file": "skin_wedding_portrait.webp",
+    "display_name_cn": "深红的虞美人"
+  },
+  {
+    "index": 30,
+    "zh_name": "赤城",
+    "char_slug": "akagi",
+    "source_folder": "Akagi",
+    "source_file": "Akagi_METAWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Akagi\\Akagi_METAWithoutBG.png",
+    "orig_size": [
+      2048,
+      1439
+    ],
+    "orig_bytes": 3203896,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "赤城·META_avatar.webp",
+    "portrait_file": "赤城·META_portrait.webp",
+    "crop_box": [
+      848,
+      316,
+      1239,
+      805
+    ],
+    "avatar_bytes": 17614,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1124
+    ],
+    "portrait_bytes": 356712,
+    "portrait_q": 62,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E8%B5%A4%E5%9F%8E%C2%B7META_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/akagi/%E8%B5%A4%E5%9F%8E%C2%B7META_portrait.webp",
+    "old_avatar_file": "skin_meta_avatar.webp",
+    "old_portrait_file": "skin_meta_portrait.webp",
+    "display_name_cn": "赤城·META"
+  },
+  {
+    "index": 31,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_Eugen.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_Eugen.png",
+    "orig_size": [
+      1500,
+      1250
+    ],
+    "orig_bytes": 1676429,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": true,
+    "avatar_file": "欧根亲王_avatar.webp",
+    "portrait_file": "欧根亲王_portrait.webp",
+    "crop_box": [
+      436,
+      0,
+      774,
+      423
+    ],
+    "avatar_bytes": 20664,
+    "avatar_q": 86,
+    "portrait_size": [
+      1500,
+      1250
+    ],
+    "portrait_bytes": 263038,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B_portrait.webp",
+    "old_avatar_file": "avatar.webp",
+    "old_portrait_file": "portrait.webp",
+    "display_name_cn": "欧根亲王"
+  },
+  {
+    "index": 32,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenBunnyWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenBunnyWithoutBG.png",
+    "orig_size": [
+      2048,
+      1329
+    ],
+    "orig_bytes": 2903541,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "微醺与赌注之间_avatar.webp",
+    "portrait_file": "微醺与赌注之间_portrait.webp",
+    "crop_box": [
+      730,
+      186,
+      1154,
+      717
+    ],
+    "avatar_bytes": 18930,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1038
+    ],
+    "portrait_bytes": 247072,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E5%BE%AE%E9%86%BA%E4%B8%8E%E8%B5%8C%E6%B3%A8%E4%B9%8B%E9%97%B4_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E5%BE%AE%E9%86%BA%E4%B8%8E%E8%B5%8C%E6%B3%A8%E4%B9%8B%E9%97%B4_portrait.webp",
+    "old_avatar_file": "skin_bunny_avatar.webp",
+    "old_portrait_file": "skin_bunny_portrait.webp",
+    "display_name_cn": "微醺与赌注之间"
+  },
+  {
+    "index": 33,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenMaid.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenMaid.png",
+    "orig_size": [
+      1726,
+      2048
+    ],
+    "orig_bytes": 1850031,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "沉醉于夜_avatar.webp",
+    "portrait_file": "沉醉于夜_portrait.webp",
+    "crop_box": [
+      615,
+      634,
+      1007,
+      1125
+    ],
+    "avatar_bytes": 15036,
+    "avatar_q": 86,
+    "portrait_size": [
+      1348,
+      1600
+    ],
+    "portrait_bytes": 183970,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C_portrait.webp",
+    "old_avatar_file": "skin_maid_avatar.webp",
+    "old_portrait_file": "skin_maid_portrait.webp",
+    "display_name_cn": "沉醉于夜"
+  },
+  {
+    "index": 34,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenNew_Year.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenNew_Year.png",
+    "orig_size": [
+      1024,
+      914
+    ],
+    "orig_bytes": 1133760,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "百花缭乱_avatar.webp",
+    "portrait_file": "百花缭乱_portrait.webp",
+    "crop_box": [
+      355,
+      18,
+      647,
+      383
+    ],
+    "avatar_bytes": 21156,
+    "avatar_q": 86,
+    "portrait_size": [
+      1024,
+      914
+    ],
+    "portrait_bytes": 208052,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E7%99%BE%E8%8A%B1%E7%BC%AD%E4%B9%B1_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E7%99%BE%E8%8A%B1%E7%BC%AD%E4%B9%B1_portrait.webp",
+    "old_avatar_file": "skin_new_year_avatar.webp",
+    "old_portrait_file": "skin_new_year_portrait.webp",
+    "display_name_cn": "百花缭乱"
+  },
+  {
+    "index": 35,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenParty.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenParty.png",
+    "orig_size": [
+      1400,
+      1372
+    ],
+    "orig_bytes": 1547091,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "Wein Kornblume_avatar.webp",
+    "portrait_file": "Wein Kornblume_portrait.webp",
+    "crop_box": [
+      472,
+      274,
+      844,
+      740
+    ],
+    "avatar_bytes": 16410,
+    "avatar_q": 86,
+    "portrait_size": [
+      1400,
+      1372
+    ],
+    "portrait_bytes": 319294,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/Wein%20Kornblume_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/Wein%20Kornblume_portrait.webp",
+    "old_avatar_file": "skin_party_avatar.webp",
+    "old_portrait_file": "skin_party_portrait.webp",
+    "display_name_cn": "Wein Kornblume"
+  },
+  {
+    "index": 36,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenRaceQueenWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenRaceQueenWithoutBG.png",
+    "orig_size": [
+      1981,
+      1034
+    ],
+    "orig_bytes": 1338704,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "Final Lap_avatar.webp",
+    "portrait_file": "Final Lap_portrait.webp",
+    "crop_box": [
+      788,
+      0,
+      1132,
+      430
+    ],
+    "avatar_bytes": 24568,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      835
+    ],
+    "portrait_bytes": 171858,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/Final%20Lap_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/Final%20Lap_portrait.webp",
+    "old_avatar_file": "skin_race_queen_avatar.webp",
+    "old_portrait_file": "skin_race_queen_portrait.webp",
+    "display_name_cn": "Final Lap"
+  },
+  {
+    "index": 37,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenSportWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenSportWithoutBG.png",
+    "orig_size": [
+      1504,
+      2048
+    ],
+    "orig_bytes": 1611714,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "闪耀达阵！_avatar.webp",
+    "portrait_file": "闪耀达阵！_portrait.webp",
+    "crop_box": [
+      145,
+      0,
+      694,
+      687
+    ],
+    "avatar_bytes": 18540,
+    "avatar_q": 86,
+    "portrait_size": [
+      1175,
+      1600
+    ],
+    "portrait_bytes": 226244,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E9%97%AA%E8%80%80%E8%BE%BE%E9%98%B5%EF%BC%81_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E9%97%AA%E8%80%80%E8%BE%BE%E9%98%B5%EF%BC%81_portrait.webp",
+    "old_avatar_file": "skin_sport_avatar.webp",
+    "old_portrait_file": "skin_sport_portrait.webp",
+    "display_name_cn": "闪耀达阵！"
+  },
+  {
+    "index": 38,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenSummer.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenSummer.png",
+    "orig_size": [
+      1023,
+      982
+    ],
+    "orig_bytes": 863548,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "永不褪色的笑容_avatar.webp",
+    "portrait_file": "永不褪色的笑容_portrait.webp",
+    "crop_box": [
+      399,
+      0,
+      664,
+      332
+    ],
+    "avatar_bytes": 23486,
+    "avatar_q": 86,
+    "portrait_size": [
+      1023,
+      982
+    ],
+    "portrait_bytes": 192444,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%B0%B8%E4%B8%8D%E8%A4%AA%E8%89%B2%E7%9A%84%E7%AC%91%E5%AE%B9_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%B0%B8%E4%B8%8D%E8%A4%AA%E8%89%B2%E7%9A%84%E7%AC%91%E5%AE%B9_portrait.webp",
+    "old_avatar_file": "skin_summer_avatar.webp",
+    "old_portrait_file": "skin_summer_portrait.webp",
+    "display_name_cn": "永不褪色的笑容"
+  },
+  {
+    "index": 39,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenSummerOld.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenSummerOld.png",
+    "orig_size": [
+      1024,
+      983
+    ],
+    "orig_bytes": 1000937,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "永不褪色的笑容_旧版_avatar.webp",
+    "portrait_file": "永不褪色的笑容_旧版_portrait.webp",
+    "crop_box": [
+      398,
+      0,
+      663,
+      332
+    ],
+    "avatar_bytes": 23522,
+    "avatar_q": 86,
+    "portrait_size": [
+      1024,
+      983
+    ],
+    "portrait_bytes": 189444,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%B0%B8%E4%B8%8D%E8%A4%AA%E8%89%B2%E7%9A%84%E7%AC%91%E5%AE%B9_%E6%97%A7%E7%89%88_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E6%B0%B8%E4%B8%8D%E8%A4%AA%E8%89%B2%E7%9A%84%E7%AC%91%E5%AE%B9_%E6%97%A7%E7%89%88_portrait.webp",
+    "old_avatar_file": "skin_summer_old_avatar.webp",
+    "old_portrait_file": "skin_summer_old_portrait.webp",
+    "display_name_cn": "永不褪色的笑容_旧版"
+  },
+  {
+    "index": 40,
+    "zh_name": "欧根亲王",
+    "char_slug": "prinz_eugen",
+    "source_folder": "Prinz Eugen",
+    "source_file": "Prinz_EugenWedding.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Prinz Eugen\\Prinz_EugenWedding.png",
+    "orig_size": [
+      841,
+      1024
+    ],
+    "orig_bytes": 947696,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "命运交响曲_avatar.webp",
+    "portrait_file": "命运交响曲_portrait.webp",
+    "crop_box": [
+      357,
+      0,
+      629,
+      340
+    ],
+    "avatar_bytes": 20954,
+    "avatar_q": 86,
+    "portrait_size": [
+      841,
+      1024
+    ],
+    "portrait_bytes": 169192,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E5%91%BD%E8%BF%90%E4%BA%A4%E5%93%8D%E6%9B%B2_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/prinz_eugen/%E5%91%BD%E8%BF%90%E4%BA%A4%E5%93%8D%E6%9B%B2_portrait.webp",
+    "old_avatar_file": "skin_wedding_avatar.webp",
+    "old_portrait_file": "skin_wedding_portrait.webp",
+    "display_name_cn": "命运交响曲"
+  },
+  {
+    "index": 41,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "Laffey.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\Laffey.png",
+    "orig_size": [
+      762,
+      1024
+    ],
+    "orig_bytes": 619466,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": true,
+    "avatar_file": "拉菲_avatar.webp",
+    "portrait_file": "拉菲_portrait.webp",
+    "crop_box": [
+      277,
+      0,
+      554,
+      347
+    ],
+    "avatar_bytes": 23470,
+    "avatar_q": 86,
+    "portrait_size": [
+      762,
+      1024
+    ],
+    "portrait_bytes": 126112,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%8B%89%E8%8F%B2_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%8B%89%E8%8F%B2_portrait.webp",
+    "old_avatar_file": "avatar.webp",
+    "old_portrait_file": "portrait.webp",
+    "display_name_cn": "拉菲"
+  },
+  {
+    "index": 42,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyBilibili.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyBilibili.png",
+    "orig_size": [
+      578,
+      1024
+    ],
+    "orig_bytes": 454489,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "33娘_avatar.webp",
+    "portrait_file": "33娘_portrait.webp",
+    "crop_box": [
+      90,
+      0,
+      367,
+      347
+    ],
+    "avatar_bytes": 18596,
+    "avatar_q": 86,
+    "portrait_size": [
+      578,
+      1024
+    ],
+    "portrait_bytes": 93620,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/33%E5%A8%98_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/33%E5%A8%98_portrait.webp",
+    "old_avatar_file": "skin_bilibili_avatar.webp",
+    "old_portrait_file": "skin_bilibili_portrait.webp",
+    "display_name_cn": "33娘"
+  },
+  {
+    "index": 43,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyBluray.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyBluray.png",
+    "orig_size": [
+      1335,
+      1400
+    ],
+    "orig_bytes": 2282363,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "野餐奇遇？_avatar.webp",
+    "portrait_file": "野餐奇遇？_portrait.webp",
+    "crop_box": [
+      507,
+      0,
+      875,
+      460
+    ],
+    "avatar_bytes": 16888,
+    "avatar_q": 86,
+    "portrait_size": [
+      1335,
+      1400
+    ],
+    "portrait_bytes": 317354,
+    "portrait_q": 76,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E9%87%8E%E9%A4%90%E5%A5%87%E9%81%87%EF%BC%9F_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E9%87%8E%E9%A4%90%E5%A5%87%E9%81%87%EF%BC%9F_portrait.webp",
+    "old_avatar_file": "skin_bluray_avatar.webp",
+    "old_portrait_file": "skin_bluray_portrait.webp",
+    "display_name_cn": "野餐奇遇？"
+  },
+  {
+    "index": 44,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyBluray2WithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyBluray2WithoutBG.png",
+    "orig_size": [
+      2048,
+      1694
+    ],
+    "orig_bytes": 1579629,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "大扫除的始末_avatar.webp",
+    "portrait_file": "大扫除的始末_portrait.webp",
+    "crop_box": [
+      399,
+      464,
+      859,
+      1039
+    ],
+    "avatar_bytes": 15478,
+    "avatar_q": 86,
+    "portrait_size": [
+      1600,
+      1323
+    ],
+    "portrait_bytes": 240936,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E5%A4%A7%E6%89%AB%E9%99%A4%E7%9A%84%E5%A7%8B%E6%9C%AB_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E5%A4%A7%E6%89%AB%E9%99%A4%E7%9A%84%E5%A7%8B%E6%9C%AB_portrait.webp",
+    "old_avatar_file": "skin_bluray2_avatar.webp",
+    "old_portrait_file": "skin_bluray2_portrait.webp",
+    "display_name_cn": "大扫除的始末"
+  },
+  {
+    "index": 45,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyCoCo.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyCoCo.png",
+    "orig_size": [
+      1026,
+      1011
+    ],
+    "orig_bytes": 1054179,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "兔兔店员？_avatar.webp",
+    "portrait_file": "兔兔店员？_portrait.webp",
+    "crop_box": [
+      312,
+      0,
+      584,
+      340
+    ],
+    "avatar_bytes": 17992,
+    "avatar_q": 86,
+    "portrait_size": [
+      1026,
+      1011
+    ],
+    "portrait_bytes": 181496,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E5%85%94%E5%85%94%E5%BA%97%E5%91%98%EF%BC%9F_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E5%85%94%E5%85%94%E5%BA%97%E5%91%98%EF%BC%9F_portrait.webp",
+    "old_avatar_file": "skin_co_co_avatar.webp",
+    "old_portrait_file": "skin_co_co_portrait.webp",
+    "display_name_cn": "兔兔店员？"
+  },
+  {
+    "index": 46,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyIdol.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyIdol.png",
+    "orig_size": [
+      1216,
+      1399
+    ],
+    "orig_bytes": 870956,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "兔兔偶像·提不起劲_avatar.webp",
+    "portrait_file": "兔兔偶像·提不起劲_portrait.webp",
+    "crop_box": [
+      394,
+      237,
+      796,
+      740
+    ],
+    "avatar_bytes": 15170,
+    "avatar_q": 86,
+    "portrait_size": [
+      1216,
+      1399
+    ],
+    "portrait_bytes": 318698,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E5%85%94%E5%85%94%E5%81%B6%E5%83%8F%C2%B7%E6%8F%90%E4%B8%8D%E8%B5%B7%E5%8A%B2_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E5%85%94%E5%85%94%E5%81%B6%E5%83%8F%C2%B7%E6%8F%90%E4%B8%8D%E8%B5%B7%E5%8A%B2_portrait.webp",
+    "old_avatar_file": "skin_idol_avatar.webp",
+    "old_portrait_file": "skin_idol_portrait.webp",
+    "display_name_cn": "兔兔偶像·提不起劲"
+  },
+  {
+    "index": 47,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyKFC.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyKFC.png",
+    "orig_size": [
+      2036,
+      2048
+    ],
+    "orig_bytes": 3650435,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "鸡肉卷，还有倦意…_avatar.webp",
+    "portrait_file": "鸡肉卷，还有倦意…_portrait.webp",
+    "crop_box": [
+      727,
+      512,
+      1185,
+      1085
+    ],
+    "avatar_bytes": 13294,
+    "avatar_q": 86,
+    "portrait_size": [
+      1591,
+      1600
+    ],
+    "portrait_bytes": 298838,
+    "portrait_q": 82,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E9%B8%A1%E8%82%89%E5%8D%B7%EF%BC%8C%E8%BF%98%E6%9C%89%E5%80%A6%E6%84%8F%E2%80%A6_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E9%B8%A1%E8%82%89%E5%8D%B7%EF%BC%8C%E8%BF%98%E6%9C%89%E5%80%A6%E6%84%8F%E2%80%A6_portrait.webp",
+    "old_avatar_file": "skin_kfc_avatar.webp",
+    "old_portrait_file": "skin_kfc_portrait.webp",
+    "display_name_cn": "鸡肉卷，还有倦意…"
+  },
+  {
+    "index": 48,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyKai.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyKai.png",
+    "orig_size": [
+      1024,
+      986
+    ],
+    "orig_bytes": 1139784,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "改造_avatar.webp",
+    "portrait_file": "改造_portrait.webp",
+    "crop_box": [
+      221,
+      138,
+      536,
+      532
+    ],
+    "avatar_bytes": 27342,
+    "avatar_q": 86,
+    "portrait_size": [
+      1024,
+      986
+    ],
+    "portrait_bytes": 231006,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%94%B9%E9%80%A0_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%94%B9%E9%80%A0_portrait.webp",
+    "old_avatar_file": "skin_kai_avatar.webp",
+    "old_portrait_file": "skin_kai_portrait.webp",
+    "display_name_cn": "改造"
+  },
+  {
+    "index": 49,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyNew_Year.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyNew_Year.png",
+    "orig_size": [
+      759,
+      1024
+    ],
+    "orig_bytes": 797210,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "雪兔与苹果糖_avatar.webp",
+    "portrait_file": "雪兔与苹果糖_portrait.webp",
+    "crop_box": [
+      235,
+      0,
+      512,
+      347
+    ],
+    "avatar_bytes": 19836,
+    "avatar_q": 86,
+    "portrait_size": [
+      759,
+      1024
+    ],
+    "portrait_bytes": 142276,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E9%9B%AA%E5%85%94%E4%B8%8E%E8%8B%B9%E6%9E%9C%E7%B3%96_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E9%9B%AA%E5%85%94%E4%B8%8E%E8%8B%B9%E6%9E%9C%E7%B3%96_portrait.webp",
+    "old_avatar_file": "skin_new_year_avatar.webp",
+    "old_portrait_file": "skin_new_year_portrait.webp",
+    "display_name_cn": "雪兔与苹果糖"
+  },
+  {
+    "index": 50,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyOriginal.jpg",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyOriginal.jpg",
+    "orig_size": [
+      514,
+      1020
+    ],
+    "orig_bytes": 47070,
+    "has_transparent_bg": false,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "拉菲_原版_JPG_avatar.webp",
+    "portrait_file": "拉菲_原版_JPG_portrait.webp",
+    "crop_box": [
+      123,
+      40,
+      390,
+      373
+    ],
+    "avatar_bytes": 14556,
+    "avatar_q": 92,
+    "portrait_size": [
+      514,
+      1020
+    ],
+    "portrait_bytes": 57824,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%8B%89%E8%8F%B2_%E5%8E%9F%E7%89%88_JPG_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%8B%89%E8%8F%B2_%E5%8E%9F%E7%89%88_JPG_portrait.webp",
+    "old_avatar_file": "skin_original_jpg_avatar.webp",
+    "old_portrait_file": "skin_original_jpg_portrait.webp",
+    "display_name_cn": "拉菲_原版_JPG"
+  },
+  {
+    "index": 51,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyOriginal.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyOriginal.png",
+    "orig_size": [
+      521,
+      1031
+    ],
+    "orig_bytes": 1166265,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "拉菲_原版_avatar.webp",
+    "portrait_file": "拉菲_原版_portrait.webp",
+    "crop_box": [
+      121,
+      0,
+      397,
+      346
+    ],
+    "avatar_bytes": 16246,
+    "avatar_q": 86,
+    "portrait_size": [
+      521,
+      1031
+    ],
+    "portrait_bytes": 98142,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%8B%89%E8%8F%B2_%E5%8E%9F%E7%89%88_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%8B%89%E8%8F%B2_%E5%8E%9F%E7%89%88_portrait.webp",
+    "old_avatar_file": "skin_original_avatar.webp",
+    "old_portrait_file": "skin_original_portrait.webp",
+    "display_name_cn": "拉菲_原版"
+  },
+  {
+    "index": 52,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyPartyWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyPartyWithoutBG.png",
+    "orig_size": [
+      2047,
+      1067
+    ],
+    "orig_bytes": 1439918,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "白日慵懒_avatar.webp",
+    "portrait_file": "白日慵懒_portrait.webp",
+    "crop_box": [
+      526,
+      46,
+      879,
+      488
+    ],
+    "avatar_bytes": 18224,
+    "avatar_q": 92,
+    "portrait_size": [
+      1600,
+      834
+    ],
+    "portrait_bytes": 195226,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E7%99%BD%E6%97%A5%E6%85%B5%E6%87%92_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E7%99%BD%E6%97%A5%E6%85%B5%E6%87%92_portrait.webp",
+    "old_avatar_file": "skin_party_avatar.webp",
+    "old_portrait_file": "skin_party_portrait.webp",
+    "display_name_cn": "白日慵懒"
+  },
+  {
+    "index": 53,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyRPGWithoutBG.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyRPGWithoutBG.png",
+    "orig_size": [
+      999,
+      1093
+    ],
+    "orig_bytes": 417239,
+    "has_transparent_bg": true,
+    "is_without_bg_file": true,
+    "is_base": false,
+    "avatar_file": "末日沉眠…_avatar.webp",
+    "portrait_file": "末日沉眠…_portrait.webp",
+    "crop_box": [
+      114,
+      240,
+      428,
+      633
+    ],
+    "avatar_bytes": 19856,
+    "avatar_q": 86,
+    "portrait_size": [
+      999,
+      1093
+    ],
+    "portrait_bytes": 110492,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%9C%AB%E6%97%A5%E6%B2%89%E7%9C%A0%E2%80%A6_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E6%9C%AB%E6%97%A5%E6%B2%89%E7%9C%A0%E2%80%A6_portrait.webp",
+    "old_avatar_file": "skin_rpg_avatar.webp",
+    "old_portrait_file": "skin_rpg_portrait.webp",
+    "display_name_cn": "末日沉眠…"
+  },
+  {
+    "index": 54,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeySpring.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeySpring.png",
+    "orig_size": [
+      1110,
+      1199
+    ],
+    "orig_bytes": 1026571,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "白兔迎春_avatar.webp",
+    "portrait_file": "白兔迎春_portrait.webp",
+    "crop_box": [
+      357,
+      0,
+      673,
+      395
+    ],
+    "avatar_bytes": 18490,
+    "avatar_q": 86,
+    "portrait_size": [
+      1110,
+      1199
+    ],
+    "portrait_bytes": 249454,
+    "portrait_q": 88,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E7%99%BD%E5%85%94%E8%BF%8E%E6%98%A5_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E7%99%BD%E5%85%94%E8%BF%8E%E6%98%A5_portrait.webp",
+    "old_avatar_file": "skin_spring_avatar.webp",
+    "old_portrait_file": "skin_spring_portrait.webp",
+    "display_name_cn": "白兔迎春"
+  },
+  {
+    "index": 55,
+    "zh_name": "拉菲",
+    "char_slug": "laffey",
+    "source_folder": "Laffey",
+    "source_file": "LaffeyWedding.png",
+    "source_path": "G:\\Kua Ke\\碧蓝航线训练集\\Laffey\\LaffeyWedding.png",
+    "orig_size": [
+      1195,
+      1200
+    ],
+    "orig_bytes": 1431436,
+    "has_transparent_bg": true,
+    "is_without_bg_file": false,
+    "is_base": false,
+    "avatar_file": "白兔与誓约_avatar.webp",
+    "portrait_file": "白兔与誓约_portrait.webp",
+    "crop_box": [
+      456,
+      0,
+      775,
+      399
+    ],
+    "avatar_bytes": 26934,
+    "avatar_q": 86,
+    "portrait_size": [
+      1195,
+      1200
+    ],
+    "portrait_bytes": 348982,
+    "portrait_q": 62,
+    "avatar_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E7%99%BD%E5%85%94%E4%B8%8E%E8%AA%93%E7%BA%A6_avatar.webp",
+    "portrait_url": "https://fastly.jsdelivr.net/gh/yuezhangshi911-beep/azur-lane-card-assets@main/assets/laffey/%E7%99%BD%E5%85%94%E4%B8%8E%E8%AA%93%E7%BA%A6_portrait.webp",
+    "old_avatar_file": "skin_wedding_avatar.webp",
+    "old_portrait_file": "skin_wedding_portrait.webp",
+    "display_name_cn": "白兔与誓约"
+  }
+]
